@@ -251,3 +251,6 @@ Checklist/explanation scenes keep their point rows (check + text) as-is, and BEL
 
 ## CHECKLIST CARD LAYOUT (Bung, 2026-12-13, contoh disetujui)
 No outer checklist box. Each checklist/explanation item is its OWN floating card (check badge + text) over the background, entering staggered with spring; below the item cards sits the large realistic 2D illustration panel, which CHANGES image per point: each point has its own realistic image shown large in the panel in turn, synced with that point card's highlight/stagger — never one static image for all points. Headline stickers above, presenter bottom-right, subtitle sticker bottom-left. This replaces the boxed-checklist layout.
+
+## FLAT-REAL TRANSPARENT ILLUSTRATION (Bung, 2026-12-13, contoh disetujui)
+Per-point illustrations are flat-design but highly detailed/realistic rendered objects on TRANSPARENT background, floating directly over the scene background with a soft shadow — NO panel box. They change per point, synced with the highlighted card, entering with spring + motion trail, idle floating. Backgrounds are never stiff stills: slow Ken Burns with easing, two-layer parallax (mist/light layers drifting), sparkle sprites, light sweep, ambient floating — all eased, motion offset from presenter.
