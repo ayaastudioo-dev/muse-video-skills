@@ -264,5 +264,5 @@ Per-point illustrations are flat-design but highly detailed/realistic rendered o
 No slow crossfades between regular scenes.
 
 ## MUSIC SYNC + DISTINCT PER-POINT IMAGES (Bung, 2026-12-13)
-- Background music is beat-analysed and motion is synchronised to it: scene cuts, card entrances and per-point illustration swaps land on beats/accents; music ducks under narration; CC0/licensed-safe music only (soft instrumental/nasheed-style for religious topics).
+- Background music is SKIPPED for now (Bung, 2026-12-13: "musik latar skip dulu") until he reopens it; when reopened, music is beat-analysed and motion is synchronised to it: scene cuts, card entrances and per-point illustration swaps land on beats/accents; music ducks under narration; CC0/licensed-safe music only (soft instrumental/nasheed-style for religious topics).
 - Each point's illustration is a DIFFERENT image matching that point — reusing one image across points fails QC, even in samples presented as final-standard.
