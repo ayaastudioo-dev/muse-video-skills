@@ -233,3 +233,15 @@ After a finished video is delivered, the final send choice must name the DESTINA
 
 ## REALISTIC ASSETS RULE (Bung, 2026-12-13)
 Every visual asset shown for a topic — backgrounds, props, objects, scene illustrations, diagram imagery — must be REALISTIC / rich painterly naik-kelas quality, AI-generated and verified on a read-back still. Flat code-drawn pictures and flat icons are no longer acceptable as topic assets. Code keeps only what needs precision: layout, headline/subtitle text, numbers, diagram structure and labels, easing motion, parallax and ambient effects. When a diagram needs imagery, its pictures are realistic generated assets placed inside the code-built diagram frame.
+
+## ANIMATION PRINCIPLES RULE (Bung, 2026-12-13)
+Every /motion video uses these eight principles, each placed where it belongs — never all at once on one element:
+- **Easing** — every movement accelerates/decelerates (ease-out entrances, ease-in-out travels); no linear constant-speed motion except ambient drift.
+- **Spring** — cards, headline stickers, badges and the presenter entrance pop in with a soft spring settle, no excessive bounce.
+- **Squash & stretch** — only on playful accents: icon/badge pops, button presses, symbol landings; subtle (max ~8% scale deformation), never on text blocks, diagrams or the presenter face.
+- **Follow-through** — trailing elements keep moving after the main element stops: card shadow/labels settle a beat later, presenter gestures overshoot slightly, ambient particles drift on.
+- **Stagger** — list rows, diagram parts, pill labels and headline lines enter in sequence with ~0.12–0.18s gaps, guiding the eye in reading order.
+- **Floating** — hero symbols and pill labels idle-float gently (slow sine, small amplitude) so the stage stays alive; background ambient (mist, sparkles) floats at parallax speed, offset from presenter motion.
+- **Sprite** — frame-based sprite accents where they fit: sparkle bursts, star twinkles, small looping icon animations; clean alpha, matched palette, never covering text.
+- **Motion trail** — fast-moving elements (flying labels, scanning light, falling items, route drawing) leave a short fading trail/ghost so speed reads clearly; trails fade within ~0.3s and never smear readable text.
+Placement check at Gate 3 shot notes (name which principles each scene uses) and Gate 5 QC (no linear motion, no misplaced squash on text/diagram, trails clean).
