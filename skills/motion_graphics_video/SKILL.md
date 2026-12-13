@@ -245,3 +245,6 @@ Every /motion video uses these eight principles, each placed where it belongs �
 - **Sprite** — frame-based sprite accents where they fit: sparkle bursts, star twinkles, small looping icon animations; clean alpha, matched palette, never covering text.
 - **Motion trail** — fast-moving elements (flying labels, scanning light, falling items, route drawing) leave a short fading trail/ghost so speed reads clearly; trails fade within ~0.3s and never smear readable text.
 Placement check at Gate 3 shot notes (name which principles each scene uses) and Gate 5 QC (no linear motion, no misplaced squash on text/diagram, trails clean).
+
+## PER-ITEM ASSET RULE (Bung, 2026-12-13)
+Every checklist item and explanation point must carry its OWN realistic topic image asset beside its text — never a bare check icon + text. Example: "Mandi Jumat" gets a realistic shower/towel morning-light image, "Datang lebih awal" a mosque door at dawn, "Baca Al-Kahfi" an open mushaf, "Perbanyak selawat" a tasbih. Per-item images are AI-generated realistic/painterly, verified on read-back stills, enter with spring + light squash, stagger in reading order; the text stays code-precise. A checklist scene whose items lack per-item images fails Gate 4/5 QC.
