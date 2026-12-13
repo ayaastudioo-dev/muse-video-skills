@@ -30,6 +30,26 @@ dibuat sebagai jawaban referensi ASMR hujan @abdullahridhos di Threads
 
 Default rekomendasi: 1C 2A 3B 4A 5A 6A.
 
+## Kamera mengikuti judul (Habibi, 2026-12-13)
+
+Gerak kamera ditentukan makna judul/tema yang Habibi kasih, bukan default
+diam. Judul menang atas kode kamera intake; kalau kode yang dipilih
+bertentangan dengan judul, tanyakan dulu sebelum generate.
+
+- **Judul aktivitas/gerak** (marathon, mendaki, berjalan, menyusuri,
+  bersepeda, berlayar): kamera POV orang pertama bergerak maju mengikuti
+  aktivitasnya, seperti mata pelakunya — cone/pohon/batu lewat di samping,
+  goyangan handheld ritme langkah. Orang tetap tidak terlihat (aturan tanpa
+  orang berlaku) kecuali Habibi eksplisit minta ada orangnya.
+  Contoh: "/asmr Marathon di atas Jembatan Barelang" dan "/asmr Mendaki
+  Gunung di tengah hujan" → POV maju mengikuti rute/tanjakan.
+- **Judul landscape/pemandangan** (landscape, pemandangan, panorama):
+  kamera pan pelan kiri-kanan menyapu pemandangan, handheld halus.
+  Contoh: "/asmr Landscape Hujan di Hutan" → pan kiri-kanan.
+- **Judul adegan diam** (teras, jendela, atap seng, gang, kolam): kamera
+  diam handheld halus di satu titik (kode 5A), atau push-in/tilt bila
+  dipilih.
+
 ## Aturan realisme terkunci (inti skill ini)
 
 Target: terlihat seperti rekaman HP asli, BUKAN sinematik AI. Kelemahan
