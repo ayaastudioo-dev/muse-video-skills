@@ -248,3 +248,6 @@ Placement check at Gate 3 shot notes (name which principles each scene uses) and
 
 ## PER-ITEM ASSET RULE (Bung, 2026-12-13)
 Checklist/explanation scenes keep their point rows (check + text) as-is, and BELOW the checklist box sits ONE large realistic 2D animated illustration matching the scene/item theme — the image does NOT replace the points and is NOT a small thumbnail beside each row (Bung's correction, 2026-12-13). Backgrounds and item illustrations are super-realistic 2D painterly animation assets (AI-generated, verified on read-back stills); code animates them (easing/spring/floating/motion trail) and keeps text/numbers precise. A checklist scene without the large illustration panel below its box fails Gate 4/5 QC.
+
+## CHECKLIST CARD LAYOUT (Bung, 2026-12-13, contoh disetujui)
+No outer checklist box. Each checklist/explanation item is its OWN floating card (check badge + text) over the background, entering staggered with spring; below the item cards sits the large realistic 2D illustration panel for the scene theme. Headline stickers above, presenter bottom-right, subtitle sticker bottom-left. This replaces the boxed-checklist layout.
