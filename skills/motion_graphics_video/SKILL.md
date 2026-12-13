@@ -254,3 +254,11 @@ No outer checklist box. Each checklist/explanation item is its OWN floating card
 
 ## FLAT-REAL TRANSPARENT ILLUSTRATION (Bung, 2026-12-13, contoh disetujui)
 Per-point illustrations are flat-design but highly detailed/realistic rendered objects on TRANSPARENT background, floating directly over the scene background with a soft shadow — NO panel box. They change per point, synced with the highlighted card, entering with spring + motion trail, idle floating. Backgrounds are never stiff stills: slow Ken Burns with easing, two-layer parallax (mist/light layers drifting), sparkle sprites, light sweep, ambient floating — all eased, motion offset from presenter.
+
+## SCENE TRANSITION STANDARD (Bung, 2026-12-13)
+- Hard cut on the narration beat is the default scene/background change; headline/cards spring in staggered, background Ken Burns easing starts on the cut, presenter enters 0.3-0.5s later (motion offset).
+- Slide-push transition for tutorial step changes.
+- Zoom-through (ending frontal, held 1.5-2s) when entering a diagram/explanation material.
+- Fade only for the closing/outro.
+- Per-point illustration swaps use spring + motion-trail ghost.
+No slow crossfades between regular scenes.
