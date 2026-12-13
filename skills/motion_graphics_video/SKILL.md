@@ -230,3 +230,6 @@ Checked at Gate 3 (storyboard) and Gate 5 (final QC):
 
 ## SEND DESTINATION RULE (Bung, 2026-12-13)
 After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present **Kirim ke Paham60Detik**, **Kirim ke Roblox**, and **Jangan kirim** as the options. Each destination has its own n8n webhook; never mix them up. Send only to the destination Bung picks, and report the HTTP status and post ID back.
+
+## REALISTIC ASSETS RULE (Bung, 2026-12-13)
+Every visual asset shown for a topic — backgrounds, props, objects, scene illustrations, diagram imagery — must be REALISTIC / rich painterly naik-kelas quality, AI-generated and verified on a read-back still. Flat code-drawn pictures and flat icons are no longer acceptable as topic assets. Code keeps only what needs precision: layout, headline/subtitle text, numbers, diagram structure and labels, easing motion, parallax and ambient effects. When a diagram needs imagery, its pictures are realistic generated assets placed inside the code-built diagram frame.
