@@ -93,3 +93,6 @@ Companion skill `hidup_video` (`/hidup`) applies in full to every /onthel produc
 - **Suara hidup:** 3 layers — continuous route bed (wind, village/market murmur, crossfaded per segment), mid-distance life (far motorbike, rooster, distant voices), mandatory foley for contacts: chain/pedals, tyre sound per actual surface, brake squeak, bell, feet on the ground at stops.
 - **Prop/bike punya ingatan:** dust accumulates on the ridden bike, a modif part fitted in the garage stays fitted for the rest of the video, stamina/energy state persists — a resetting bike or prop fails QC.
 - **HIDUP Check in QC:** muted 1× watch — any 3 s stretch with no rider micro-motion AND no world motion fails (a pure ride shot passes on world life alone); plus surface-foley check and bike-state first-vs-last check. Report the result in delivery in one honest line.
+
+## SEND DESTINATION RULE (Bung, 2026-12-13)
+After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present **Kirim ke Paham60Detik**, **Kirim ke Roblox**, and **Jangan kirim** as the options. Each destination has its own n8n webhook; never mix them up. Send only to the destination Bung picks, and report the HTTP status and post ID back.

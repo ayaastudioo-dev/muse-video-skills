@@ -255,3 +255,6 @@ Proven across the three Uji Pro craft tests (project `projects/uji-pro-20dtk/` â
 
 - **Every "fixed / passed / visible" claim in a delivery must be proven on frames EXTRACTED FROM THE FINAL RENDERED MP4** (ffmpeg grabs at named timestamps), never from one-off pre-render stills â€” the sequential render can and does diverge from single stills (V2's Shot-1 face-lighting claim passed in stills and failed in the final file).
 - **The delivery report lists the evidence timestamp for each claim** (e.g. "two-shot: t9.5 & t11.0"); anything that cannot be proven this way is reported as partial, honestly.
+
+## SEND DESTINATION RULE (Bung, 2026-12-13)
+After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present **Kirim ke Paham60Detik**, **Kirim ke Roblox**, and **Jangan kirim** as the options. Each destination has its own n8n webhook; never mix them up. Send only to the destination Bung picks, and report the HTTP status and post ID back.

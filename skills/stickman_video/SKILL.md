@@ -461,3 +461,6 @@ Companion skill `hidup_video` (`/hidup`) applies in full to every /stickman prod
   to the creator's own n8n, presenting the two options **Kirim** and **Jangan kirim**;
   never send without that approval (webhook: `<YOUR_N8N_WEBHOOK_URL>`; keep the
   payload schema in your own `docs/n8n-video-webhook.md` notes).
+
+## SEND DESTINATION RULE (Bung, 2026-12-13)
+After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present **Kirim ke Paham60Detik**, **Kirim ke Roblox**, and **Jangan kirim** as the options. Each destination has its own n8n webhook; never mix them up. Send only to the destination Bung picks, and report the HTTP status and post ID back.

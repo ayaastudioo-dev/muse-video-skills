@@ -80,3 +80,6 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 - Format master: 720x1280, 30fps, H.264 + AAC.
 - Delivery: finished MP4 + universal posting package (hook title, 1–3 sentence description ending in the engagement CTA, 5–10 hashtags incl. **#build_with_muse**), honest QC notes, then ask Kirim / Jangan kirim for the n8n webhook per the standing rule (except where the user has given a standing send instruction for a series).
 - QC is three separate checks, never merged: technical (ffprobe, frame integrity), creative (watch the actual video: does it READ as colored pencil, does the boil feel alive not noisy, expressions land), user approval.
+
+## SEND DESTINATION RULE (Bung, 2026-12-13)
+After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present **Kirim ke Paham60Detik**, **Kirim ke Roblox**, and **Jangan kirim** as the options. Each destination has its own n8n webhook; never mix them up. Send only to the destination Bung picks, and report the HTTP status and post ID back.

@@ -71,3 +71,6 @@ Report the HIDUP Check result honestly in delivery, one line, alongside the host
 - Life is seasoning, not the meal: if ambient motion competes with the actor, captions, or the object-zoom rule, the actor wins — dim/pause the world, never the story.
 - Keep it cheap: seeded loops and offsets, no per-frame unique animation for background life; if a life element would blow the render-time budget, say so at scene-table stage and pick a cheaper one.
 - Never claim a life element is in the video when it was cut or never built — the delivery line states what was actually used (breath/blink set, world motions, foley layers).
+
+## SEND DESTINATION RULE (Bung, 2026-12-13)
+After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present **Kirim ke Paham60Detik**, **Kirim ke Roblox**, and **Jangan kirim** as the options. Each destination has its own n8n webhook; never mix them up. Send only to the destination Bung picks, and report the HTTP status and post ID back.

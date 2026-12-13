@@ -227,3 +227,6 @@ Checked at Gate 3 (storyboard) and Gate 5 (final QC):
 - Offer a 60 second cut when the checked duration is near 90 seconds and the user plans to post on TikTok or Reels, and keep the long version as the master.
 
 - Draw a missing vector yourself in the same palette instead of mixing in an external asset with a different style, when only one or two illustrations are missing.
+
+## SEND DESTINATION RULE (Bung, 2026-12-13)
+After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present **Kirim ke Paham60Detik**, **Kirim ke Roblox**, and **Jangan kirim** as the options. Each destination has its own n8n webhook; never mix them up. Send only to the destination Bung picks, and report the HTTP status and post ID back.
