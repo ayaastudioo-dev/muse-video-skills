@@ -92,6 +92,8 @@ Multi-location stories are normal: each location is a separate object group in t
 
 Every video opens with one hook type, planted visually AND in the first narration/dialog line. No "halo guys" intros.
 
+**FRAME-1 RULE (2026-12-13, from the 3,098-Shorts data study):** the very first frame must already show the ghost / oddity / payoff object AND a big readable title text — the format must be understood in one second, before any narration lands. No slow establishing shot, no empty kampung pan, no character walking in first. Shorts distribution tests the video on a small seed group first; a weak first second means swipe-away and the video stalls at the ~1K wall. Gate 3 storyboard still #1 and Gate 5 final-MP4 frame #1 must both prove this: oddity visible + title text readable in frame one.
+
 - **Hook Larangan** — "Jangan pernah ... setelah maghrib." (horor)
 - **Hook Keanehan** — "Bayangin ada danau yang punya 2 rasa..." (fakta unik, pola Labuan Cermin)
 - **Hook Pertanyaan** — "Kenapa kolam ini bikin lelenya nggak mati?"
