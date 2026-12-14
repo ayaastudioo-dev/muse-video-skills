@@ -8,7 +8,7 @@ Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`)
 
 ## Snippets — 8-second previews
 
-Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (the eight skills that already have showcase examples; `/color-pencil` does not have a snippet yet) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
+Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (all nine skills now have showcase examples) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
 
 https://github.com/user-attachments/assets/941c1ceb-19d6-469b-8908-ac5614f09a68
 
@@ -60,7 +60,7 @@ One best example per skill, all produced end-to-end with the exact playbooks in 
 | ["Cara Membuat Motion Grafis"](examples/motion-cara-membuat-motion-grafis.mp4) | `/motion` | 99.47s · 1080x1920 | A full-resolution motion-graphics explainer: locked mascot presenter, kinetic typography, word-by-word sticker subtitles, all five approval gates |
 | [Onthel village-ride test](examples/onthel-keliling-kampung.mp4) | `/onthel` | 10.0s · 720x1280 | A leisurely ride through a village to terraced rice fields: detailed spoked-wheel bicycle with synced pedals and legs, game-style follow camera |
 | [PhoneBot presenter replacement](examples/gantipresenter-phonebot.mp4) | `/gantipresenter` | 58.4s | An existing talking-head video re-edited: presenter replaced by the animated 3D mascot streamer, Indonesian dub + burned-in subtitles, verified frame-by-frame with zero presenter leakage |
-| — | `/color-pencil` | — | No example in this repo yet; its first showcase production is still pending |
+| [Layangan Pertama di Kampung Senja](examples/color-pencil-layangan-pertama-kampung-senja.mp4) | `/color-pencil` | 31.7s · 720x1280 | Colored-pencil-on-paper drawn entirely with code: jittered multi-pass strokes, directional hatching, paper grain and line boil; a village kid's first kite falls, nearly hits a fence, then dances in the dusk sky |
 | [Benih Kecil Jadi Pohon Raksasa](examples/storybook-benih-kecil-jadi-pohon-raksasa.mp4) | `/storybook` | 29.5s · 720x1280 | Flat 2D pastel storybook: locked cute seed character grows through rain, a labelled soil/root cross-section and time-lapse into a giant tree, karaoke subtitles, loop-friendly falling seed ending |
 | [Mendaki Gunung Singgalang hujan deras](examples/asmr-mendaki-singgalang-hujan-deras.mp4) | `/asmr` | 10.0s · 720x1280 | First-person POV hiking a muddy rainforest trail in heavy rain: title-driven camera movement, matched rain physics (splashes and ripples in puddles), no text, no people, natural rain ASMR audio, frame+audio QC |
 
