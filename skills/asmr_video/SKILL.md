@@ -17,9 +17,17 @@ untuk halaman video pendek), lalu diperluas jadi ASMR umum.
 
 ## Kategori trigger
 
-1. **Alam**: hujan (teras atap seng, gang basah, sawah mendung, jendela
-   berembun, hutan hujan, kolam riak), sungai jernih berbatu, ombak pantai,
-   api unggun, angin di sawah/bambu, hutan pagi berkabut, air terjun kecil.
+1. **Alam** — tujuh keluarga suara alam: **hujan** (default; teras atap
+   seng, gang basah, sawah mendung, jendela berembun, hutan hujan, kolam
+   riak), **ombak/pantai** (debur, buih surut, dermaga kayu),
+   **sungai/air terjun** (gemericik, kolam alami, parit sawah), **hutan
+   pagi** (kicau burung, kabut, rumpun bambu), **api unggun/perapian**
+   (gemeretak, bara, anglo), **sawah/angin** (gelombang padi, daun
+   bertepuk), **malam desa** (jangkrik, kodok, lampu teras). Judul
+   menentukan keluarga: kata ombak/pantai = ombak, sungai/air terjun =
+   sungai, hutan/burung pagi = hutan pagi, api unggun/perapian = api,
+   sawah/angin = sawah, jangkrik/malam desa = malam desa; tanpa petunjuk
+   keluarga, default hujan.
 2. **Benda / tapping**: ketukan kuku di kayu/kaca, potong sabun, halaman
    buku dibalik, sisir/brush di permukaan, es batu di gelas, kerikil di air.
 3. **Masak / dapur**: potong sayur di talenan kayu, goreng berdesis pelan,
@@ -85,10 +93,24 @@ kamera melayang terlalu mulus.
   kelabu natural, dilarang sunset cerah/neon kecuali kreator minta eksplisit.
   Malam = satu sumber lampu hangat realistis, bukan neon warna-warni.
   Adegan cerah (ombak pagi, sawah berangin) boleh terang natural.
-- **Fisika sepadan suara-gambar**: yang terdengar harus yang terlihat.
-  Hujan deras di udara = cipratan + riak ramai di tanah dan tetesan atap.
-  Api unggun = bara menyala, percik naik, kayu runtuh pelan. Ombak =
-  buih maju-mundur seirama suara. Potong sabun = irisan jatuh satu-satu.
+- **Fisika sepadan suara-gambar**: yang terdengar harus yang terlihat,
+  satu intensitas. Suara keras dari sumber yang terlihat kecil/lemah =
+  gagal. Per keluarga alam: hujan deras di udara = cipratan + riak ramai
+  di tanah dan tetesan atap (air atap deras tapi cipratan minim = gagal);
+  ombak = debur terdengar saat ombak pecah terlihat, buih maju-surut
+  seirama suara, pasir basah mengkilap di zona surut; sungai/air terjun =
+  gemericik sepadan kecepatan arus, percik dan buih di batu, permukaan
+  bergerak terus searah aliran; hutan pagi = kicau berjarak wajar (tidak
+  semua dekat dan keras sekaligus), daun bergerak sepadan desau, kabut
+  tipis bergerak pelan; api unggun = gemeretak sepadan lidah api dan
+  bara, percik naik dan padam wajar, cahaya berkedip di tanah sekitar;
+  sawah/angin = gelombang padi searah angin dan sepadan desau, tidak ada
+  padi bergoyang melawan tetangganya; malam desa = jangkrik/kodok
+  berlapis jarak (dekat-jauh), tidak serempak seperti paduan suara, gelap
+  natural bukan hitam pekat kosong. Benda/masak: potong sabun = irisan
+  jatuh satu-satu seirama bunyi; ketukan = kontak terlihat saat bunyi
+  terdengar; goreng = desis sepadan buih minyak; tuang = aliran dan uap
+  sepadan bunyi tuangan.
 - **Warna natural**, kontras wajar, tidak ada vignette berat,
   tidak ada bokeh tetesan raksasa.
 - **Kamera HP**: diam dengan goyangan handheld sangat halus atau gerak sangat
@@ -131,6 +153,24 @@ Masak:
 22. Goreng tempe berdesis pelan di wajan hitam, minyak berbuih halus
 23. Tuang teh panas ke gelas, uap naik, sendok berdenting pelan
 24. Ulek cabai di cobek batu, gerakan memutar pelan
+
+Alam tambahan per keluarga (variasi bank, jangan ulang dalam satu batch):
+- Ombak: batu karang dihantam ombak memercik wajar; dermaga kayu tua
+  kosong, air berdebur pelan di tiang; muara sungai bertemu laut, buih
+  dan arus beradu pelan.
+- Sungai: parit sawah mengalir jernih di antara pematang; mata air di
+  kaki bukit menyembur pelan dari celah batu.
+- Hutan pagi: kebun kopi/karet pagi berembun, burung bersahutan jauh;
+  jalan setapak hutan berkabut rendah, tetesan embun jatuh sesekali;
+  rumpun bambu berderit pelan kena angin.
+- Api: perapian tungku kayu dapur kampung; api unggun tepi pantai malam
+  dengan ombak samar; bara arang di anglo tanah liat.
+- Sawah/angin: pematang dan pohon kelapa berdesir; ladang jagung/tebu
+  bergoyang searah; kebun pisang sore, daun lebar bertepuk pelan.
+- Malam desa: halaman rumah kampung, lampu teras hangat satu, jangkrik
+  ramai; tepi kolam pekarangan, kodok dan jangkrik berlapis; jalan desa
+  malam sepi, lampu jalan satu; teras rumah panggung, suara hutan jauh
+  samar.
 
 ## Produksi
 
