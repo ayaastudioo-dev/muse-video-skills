@@ -30,6 +30,16 @@ SUPERSEDES any earlier "no gates / lighter flow / no five SOP gates" statement i
 - **Lighting/mood:** warm bright daylight for village/field rides, golden late-afternoon for beach, dynamic weather possible (clouds, rain) when the story calls for it. Relaxed "gowes santai keliling kampung" feeling by default.
 - **Camera:** game-like third-person follow behind/side of the rider is the signature shot, plus FPV handlebar view, close-ups on pedalling feet/wheels, and cinematic garage angles. Reuse `projects/camera-library/camera-moves.js` (follow, groundSkim, dollyIn, closeUp, crane, risingSpiral, fpv).
 
+## SET KAYA PENUH — locked rich-environment standard (creator, 2026-12-15)
+
+Proven by a 5-second rich-set test (village warung → rice-field arc shot, the showcase example in this repo), approved by the creator as the set standard. Any earlier sparse test (flat asphalt, cone rice, crude palm, box houses, plain sky) is SUPERSEDED as a visual reference — never match it again.
+
+- **Rule:** rider + bike may stay low-poly stylized (that is the format identity); the ENVIRONMENT must never be plain low-poly. Every set is rich, textured, and layered in depth (foreground / mid / background in every establishing and follow shot).
+- **Mandatory set density per route segment:** textured road (cracks, patches, worn markings, dirt/grass edges); varied village houses (plaster/wood/brick textures, textured tile roofs, detailed doors/windows, porches, planters, moving laundry); a lived-in anchor prop with readable signage where the story passes one (warung with display jars, benches, customers, cooking smoke); utility poles with sagging cables; detailed coconut palms (curved textured trunks, many curved fronds, fruit) and banana/shade trees; rice fields as bunded plots with real rice clumps (alpha foliage, NEVER cones), reflective water, field hut, scarecrow; gradient sky with layered clouds, low sun glow, distant hills/mountains, atmospheric fog.
+- **Materials/lighting:** procedural canvas textures + bump/roughness variation on every surface (asphalt, tile, wood, plaster, brick, woven basket, foliage); soft shadows; ACES tone mapping; SEND CHECK bounce fills (warm from ground/asphalt, green from sawah). Flat color surfaces, cone vegetation, box houses, and plain-color sky are QC FAILS at still stage.
+- **Living world (/hidup) is part of the set, not decoration:** chickens pecking/scattering, cat, idle villagers/warung keeper/customers, waving child, birds, falling leaves, laundry flutter, warung smoke, sawah water shimmer — at least 2 ambient motions per route segment, checked on stills/video QC.
+- **Render cost warning (measured):** rich sets rendered ±3.7 s/frame in the test (156 frames ≈ 570 s); a 60 s video at this density ≈ 1.8 h render alone. Before any long production, optimize (smaller shadow map, aggressive instancing for foliage/houses/poles, reuse proven builders) and give a conservative render estimate at Gate 4.
+
 ## Signature game elements to use as story props
 
 Energy/stamina system (rider tires, cruises to recover), getting off the bike and walking, running/jumping/wheelie, emotes, in-game phone (missions, teleport to drag start, music, redeem codes), Photo Mode moments, and **drag races 100–400 m** at several locations. Use only what the chosen story needs.
