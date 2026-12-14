@@ -74,7 +74,7 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 
 ## Captions, sound, delivery
 
-- Captions: kinetic per-word sticker captions, thick outline + active-word backing, NO background panel, NO speaker-name chips, no character says their own name — same discipline as /roblox and /stickman. Caption text itself is rendered in a clean bold font (never pencil-boiled) for legibility.
+- Captions: kinetic per-word sticker captions, thick outline + active-word backing, NO background panel, NO speaker-name chips, no character says their own name — same discipline as /roblox and /stickman. Caption text itself is rendered in a clean bold font (never pencil-boiled) for legibility. **Active-word contrast rule (learned 2026-12-14):** the active word must stay readable at phone size after compression — dark text with a thick dark outline on a mid-tone (mustard/yellow) backing FAILS because the letters merge. Use high contrast instead: clean white text on a solid dark backing, or dark text on a light backing WITHOUT the thick outline. QC must read actual rendered frames at small size, not just check that captions do not overflow.
 - Sound: theme-matched music bed (CC0 or synthesised only) under narration, ducked before climaxes; pencil/paper SFX where fitting (soft scribble under drawing-reveal beats, page-turn whoosh on scene changes) from CC0/synthesis only.
 - Voices: Edge TTS locked per-character profiles (same table as /roblox) unless the checklist picks the user's recording.
 - Format master: 720x1280, 30fps, H.264 + AAC.
