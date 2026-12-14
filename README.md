@@ -8,7 +8,7 @@ Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`)
 
 ## Snippets — 8-second previews
 
-Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (the six skills that already have showcase examples; `/color-pencil`, `/storybook` and `/asmr` do not have snippets yet) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
+Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (the seven skills that already have showcase examples; `/color-pencil` and `/storybook` do not have snippets yet) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
 
 https://github.com/user-attachments/assets/941c1ceb-19d6-469b-8908-ac5614f09a68
 
@@ -55,7 +55,7 @@ One best example per skill, all produced end-to-end with the exact playbooks in 
 | [PhoneBot presenter replacement](examples/gantipresenter-phonebot.mp4) | `/gantipresenter` | 58.4s | An existing talking-head video re-edited: presenter replaced by the animated 3D mascot streamer, Indonesian dub + burned-in subtitles, verified frame-by-frame with zero presenter leakage |
 | — | `/color-pencil` | — | No example in this repo yet; its first showcase production is still pending |
 | — | `/storybook` | — | No example in this repo yet; the skill is new and its first showcase production is still pending |
-| — | `/asmr` | — | No example in this repo yet; example clips exist in production use but have not been added here |
+| [Mendaki Gunung Singgalang hujan deras](examples/asmr-mendaki-singgalang-hujan-deras.mp4) | `/asmr` | 10.0s · 720x1280 | First-person POV hiking a muddy rainforest trail in heavy rain: title-driven camera movement, matched rain physics (splashes and ripples in puddles), no text, no people, natural rain ASMR audio, frame+audio QC |
 
 > **Honest note:** one example video per skill **is included in this repo** under [`examples/`](examples/) — click a production title above to watch it. Full production outputs and working files are not kept here; media files are excluded elsewhere by design (see `.gitignore`). The skills are the recipes; these productions are what came out of them.
 
