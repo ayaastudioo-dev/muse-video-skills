@@ -1,29 +1,49 @@
 # ASMR Video (/asmr)
 
-Skill video ASMR hujan fotorealistik. Dibuat 2026-12-13 atas perintah
-kreator ("tambahin jadi skill kita ya /asmr") setelah contoh pertama
-(720×1280, 10 detik, teras kampung + atap seng + halaman tanah basah)
-dibuat mengikuti referensi format ASMR hujan yang beredar di media sosial
-(batch video hujan acak untuk halaman video pendek).
+Skill video ASMR fotorealistik gaya rekaman HP asli. ASMR (Autonomous
+Sensory Meridian Response) adalah sensasi rileks/merinding halus dari
+suara lembut yang detail dan dekat; intinya pemicu suara (trigger),
+bukan gambarnya. **Hujan hanya salah satu kategori, bukan keseluruhan
+skill** (diperluas 2026-12-14 atas koreksi kreator). Dibuat 2026-12-13
+dari format ASMR hujan yang beredar di media sosial (batch video pendek
+untuk halaman video pendek), lalu diperluas jadi ASMR umum.
 
 ## Pemicu
 
 - `/asmr` + tema/jumlah, mis. `/asmr 6 video acak`, `/asmr sawah mendung`,
-  `/asmr malam atap seng`.
+  `/asmr api unggun malam`, `/asmr potong sabun`, `/asmr ombak pantai pagi`.
 - Tanpa detail: tawarkan checklist intake singkat (kode di bawah), tunggu
   jawaban kreator atau "gas" untuk rekomendasi default.
+
+## Kategori trigger
+
+1. **Alam**: hujan (teras atap seng, gang basah, sawah mendung, jendela
+   berembun, hutan hujan, kolam riak), sungai jernih berbatu, ombak pantai,
+   api unggun, angin di sawah/bambu, hutan pagi berkabut, air terjun kecil.
+2. **Benda / tapping**: ketukan kuku di kayu/kaca, potong sabun, halaman
+   buku dibalik, sisir/brush di permukaan, es batu di gelas, kerikil di air.
+3. **Masak / dapur**: potong sayur di talenan kayu, goreng berdesis pelan,
+   tuang teh/kopi, aduk es, ulek bumbu.
+4. **Suara lembut lain** sesuai permintaan kreator, selama aman dan masuk
+   akal direkam HP.
+
+Aturan tanpa orang berlaku untuk kategori alam. Kategori benda/masak boleh
+menampilkan tangan saja (tanpa wajah) bila trigger-nya memang butuh tangan,
+dan hanya bila kreator tidak melarang; tangan harus natural, tidak berubah
+bentuk, kuku/jari konsisten.
 
 ## Intake (kode)
 
 1. Jumlah: A=1 · B=3 · C=6 (maksimal 6 video per pesan; batch lebih besar
    dibagi per pesan berikutnya, jangan janji lebih)
-2. Adegan: A=acak dari bank adegan · B=teras kampung · C=gang kampung ·
-   D=sawah/jalan tanah · E=jendela kamar · F=hutan/kebun · G=sungai/batu ·
-   H=atap seng malam
-3. Intensitas: A=gerimis · B=deras (default) · C=badai petir jauh
-4. Waktu: A=sore mendung (default) · B=pagi berkabut · C=malam lampu hangat
+2. Kategori/adegan: A=acak dari bank adegan · B=alam hujan · C=alam non-hujan
+   (sungai/ombak/api/angin) · D=benda/tapping · E=masak · F=sebut sendiri
+3. Intensitas suara: A=lembut sekali · B=natural (default) · C=deras/penuh
+   (mis. hujan deras, ombak besar, desis goreng ramai)
+4. Waktu: A=sore mendung (default hujan) / cahaya natural sesuai adegan ·
+   B=pagi berkabut · C=malam lampu hangat
 5. Kamera: A=diam handheld halus (default) · B=push-in sangat pelan ·
-   C=tilt dari genangan ke latar
+   C=tilt/pan pelan mengikuti subjek
 6. Durasi hasil: A=10 detik apa adanya · B=diperlambat 0,8× jadi ±12 detik
    (ffmpeg setpts+atempo, audio ikut melambat natural)
 
@@ -45,36 +65,42 @@ bertentangan dengan judul, tanyakan dulu sebelum generate.
 - **Judul landscape/pemandangan** (landscape, pemandangan, panorama):
   kamera pan pelan kiri-kanan menyapu pemandangan, handheld halus.
   Contoh: "/asmr Landscape Hujan di Hutan" → pan kiri-kanan.
-- **Judul adegan diam** (teras, jendela, atap seng, gang, kolam): kamera
-  diam handheld halus di satu titik (kode 5A), atau push-in/tilt bila
-  dipilih.
+- **Judul adegan diam** (teras, jendela, atap seng, gang, kolam, api unggun,
+  potong sabun): kamera diam handheld halus di satu titik (kode 5A), atau
+  push-in/tilt bila dipilih.
 
 ## Aturan realisme terkunci (inti skill ini)
 
 Target: terlihat seperti rekaman HP asli, BUKAN sinematik AI. Kelemahan
 referensi yang wajib dihindari: teks papan nama ngaco/berubah, objek pindah
-posisi sendiri, air atap deras tapi cipratan tanah minim, sunset cerah saat
-hujan, warna oversaturated, kamera melayang terlalu mulus.
+posisi sendiri, fisika suara-gambar tidak sepadan, warna oversaturated,
+kamera melayang terlalu mulus.
 
 - **Tanpa teks sama sekali**: tidak ada papan nama, poster, tulisan di dinding,
   watermark, logo. Teks adalah sumber artefak AI paling gampang ketahuan.
-- **Tanpa orang dan hewan**: tidak ada tangan/kaki nyempil di tepi frame.
-- **Cuaca konsisten**: langit mendung kelabu natural saat hujan deras;
-  dilarang sunset cerah/neon kecuali kreator minta eksplisit. Malam = satu
-  sumber lampu hangat realistis, bukan neon warna-warni.
-- **Fisika hujan sepadan**: garis hujan di udara, cipratan + riak cincin di
-  genangan, tetesan/aliran dari atap, dan gerakan daun kena hujan harus satu
-  intensitas. Hujan deras di udara = cipratan ramai di tanah.
-- **Warna natural** mendung, kontras wajar, tidak ada vignette berat,
+- **Tanpa orang dan hewan** untuk kategori alam: tidak ada tangan/kaki
+  nyempil di tepi frame. Kategori benda/masak: tangan saja boleh (lihat
+  kategori trigger), tanpa wajah.
+- **Cuaca/cahaya konsisten dengan trigger**: hujan deras = langit mendung
+  kelabu natural, dilarang sunset cerah/neon kecuali kreator minta eksplisit.
+  Malam = satu sumber lampu hangat realistis, bukan neon warna-warni.
+  Adegan cerah (ombak pagi, sawah berangin) boleh terang natural.
+- **Fisika sepadan suara-gambar**: yang terdengar harus yang terlihat.
+  Hujan deras di udara = cipratan + riak ramai di tanah dan tetesan atap.
+  Api unggun = bara menyala, percik naik, kayu runtuh pelan. Ombak =
+  buih maju-mundur seirama suara. Potong sabun = irisan jatuh satu-satu.
+- **Warna natural**, kontras wajar, tidak ada vignette berat,
   tidak ada bokeh tetesan raksasa.
 - **Kamera HP**: diam dengan goyangan handheld sangat halus atau gerak sangat
   pelan; dilarang glide melayang mulus ala drone.
 - **Adegan Indonesia yang masuk akal**: teras + atap seng, halaman tanah,
   daun pisang, pagar kayu, jalan tanah, sawah, warung tanpa tulisan,
-  jendela berembun. Detail boleh kaya tapi tidak ada yang mustahil.
+  jendela berembun, sungai berbatu, pantai pasir, dapur kampung. Detail
+  boleh kaya tapi tidak ada yang mustahil.
 
 ## Bank adegan (untuk mode acak, jangan ulang adegan sama dalam satu batch)
 
+Alam hujan:
 1. Teras kampung, atap seng netes, halaman tanah + genangan, daun pisang
 2. Gang kampung basah sore mendung, dinding polos tanpa poster/tulisan
 3. Jalan tanah tepi sawah mendung, genangan beriak, padi hijau (bukan sunset)
@@ -86,34 +112,59 @@ hujan, warna oversaturated, kamera melayang terlalu mulus.
 9. Kolam ikan pekarangan, riak hujan rapat, daun talas di tepi
 10. Jalan desa aspal basah, lampu jalan satu, genangan memantulkan cahaya wajar
 
+Alam non-hujan:
+11. Sungai jernih berbatu, air mengalir di sela batu, daun hanyut pelan
+12. Ombak pantai pagi, buih menyapu pasir, jejak air surut berkilau natural
+13. Api unggun malam, bara oranye, percik naik, kayu berderak
+14. Angin di sawah, padi bergelombang, daun kelapa berdesir
+15. Hutan pagi berkabut, burung jauh samar, tetes embun jatuh dari daun
+16. Air terjun kecil di tebing lumut, kabut air tipis
+
+Benda / tapping:
+17. Potong sabun batangan warna pastel, irisan tipis jatuh satu-satu
+18. Ketukan kuku pelan di meja kayu, ritme tidak beraturan natural
+19. Halaman buku tua dibalik pelan, kertas berdesir
+20. Es batu dituang ke gelas, bunyi klinting jernih
+
+Masak:
+21. Potong timun/wortel di talenan kayu, pisau ritme pelan
+22. Goreng tempe berdesis pelan di wajan hitam, minyak berbuih halus
+23. Tuang teh panas ke gelas, uap naik, sendok berdenting pelan
+24. Ulek cabai di cobek batu, gerakan memutar pelan
+
 ## Produksi
 
 - Generate per video dengan media.generate_video: vertikal 9:16, ±10 detik.
 - Prompt wajib memuat: adegan spesifik, "fotorealistik seperti rekaman HP
   asli, bukan sinematik berlebihan", aturan realisme di atas yang relevan,
-  dan audio: "suara hujan natural ASMR saja (tetesan atap/cipratan sesuai
-  adegan), tanpa musik, tanpa suara orang".
+  dan audio: "suara ASMR natural saja sesuai trigger adegan (sebutkan
+  suaranya, mis. hujan di atap seng / ombak / derak api / irisan sabun),
+  dekat dan detail, tanpa musik, tanpa suara orang" — kecuali kreator
+  eksplisit minta bisikan/narasi.
 - Batch: maksimal 6 video per pesan kreator. Kalau satu adegan gagal,
   laporkan apa adanya, jangan diam-diam mengganti tema.
-- Simpan hasil ke folder output proyekmu (mis. `projects/asmr-hujan/`) dengan nama
-  `asmr-hujan-<adegan>-<n>.mp4`.
+- Simpan hasil ke folder output proyekmu (mis. `projects/asmr/`) dengan nama
+  `asmr-<kategori>-<adegan>-<n>.mp4`.
 
 ## QC wajib sebelum kirim
 
 - ffprobe: 720×1280 (atau 9:16), durasi ±10 detik (atau ±12 bila 0,8×),
   ada stream audio.
 - Contact sheet frame (tiap ±2 detik) diperiksa visual: tidak ada teks,
-  tidak ada orang/hewan, objek tidak berubah bentuk/posisi secara mustahil,
-  warna natural, hujan terlihat di udara DAN cipratan/riak di tanah.
-- Audio dicek levelnya (volumedetect): tidak bisu, tidak clipping parah.
+  tidak ada orang/hewan (tangan saja hanya untuk benda/masak), objek tidak
+  berubah bentuk/posisi secara mustahil, warna natural, dan gerakan gambar
+  sepadan dengan trigger suaranya.
+- Audio dicek levelnya (volumedetect): tidak bisu, tidak clipping parah,
+  dan suaranya memang trigger yang diminta, bukan musik/suara orang.
 - Video yang gagal QC: regenerate adegan itu sekali; kalau masih gagal,
   kirim yang lolos dan sebutkan yang gagal beserta alasannya.
 
 ## Paket kirim + approval
 
 - Kirim video sebagai lampiran + caption siap salin + hashtag secukupnya
-  (mis. #asmrhujan #suarahujan #hujan #asmrindonesia) — caption tidak
-  mengklaim rekaman asli; label AI-generated dipakai saat posting.
+  sesuai kategori (mis. #asmr #asmrindonesia #suarahujan / #apiunggun /
+  #ombak) — caption tidak mengklaim rekaman asli; label AI-generated
+  dipakai saat posting.
 - Berhenti di approval kreator. Jangan posting, menjadwalkan, atau mengirim
   ke webhook/platform mana pun tanpa ACC eksplisit di chat.
 - Jadwal upload (mis. per jam untuk halaman video pendek) hanya dibuat bila kreator minta,
