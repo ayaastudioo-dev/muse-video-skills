@@ -1,6 +1,6 @@
 # Muse Video Skills
 
-A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with code-driven pipelines: Three.js 3D scenes, Canvas 2D line art, Remotion motion graphics, flat 2D storybook animation, photorealistic ASMR nature clips, and presenter-replacement edits. The suite currently contains **nine skills**.
+A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with code-driven pipelines: Three.js 3D scenes, Canvas 2D line art, Remotion motion graphics, flat 2D storybook animation, photorealistic ASMR nature clips, miniature-cooking videos, and presenter-replacement edits. The suite currently contains **ten skills**.
 
 Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`) that tells Muse exactly how to run one video format: a coded intake checklist the creator answers with short codes, a scene table, locked characters and voices, camera grammar, layered quality checks, and a ready-to-post delivery package.
 
@@ -8,7 +8,7 @@ Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`)
 
 ## Snippets — 8-second previews
 
-Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (all nine skills now have showcase examples) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
+Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (all ten skills now have showcase examples; the newest one, `/mini-cooking`, is linked as a file below the embedded previews) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
 
 https://github.com/user-attachments/assets/941c1ceb-19d6-469b-8908-ac5614f09a68
 
@@ -28,6 +28,8 @@ https://github.com/user-attachments/assets/f43171c6-4734-4574-bc92-f58d6904c7d7
 
 https://github.com/user-attachments/assets/f3262a7f-762d-42eb-8bb8-ec93cd3d0d93
 
+`/mini-cooking` snippet (8s): [examples/snippets/miniature-cooking-nasi-goreng.mp4](examples/snippets/miniature-cooking-nasi-goreng.mp4)
+
 ## Documentation / Dokumentasi
 
 📖 **Full usage guide (Bahasa Indonesia): [docs/PANDUAN.md](docs/PANDUAN.md)** — how to get and install these skills in Muse, how to use each command step by step (with example conversations), what you must adapt to your own setup, the shared quality system, and an FAQ/troubleshooting section.
@@ -45,6 +47,7 @@ https://github.com/user-attachments/assets/f3262a7f-762d-42eb-8bb8-ec93cd3d0d93
 | `/color-pencil` | `skills/color_pencil_video/` | Colored-pencil-on-paper videos drawn with code: jittered strokes, hatched fills, line-boil animation |
 | `/storybook` | `skills/storybook_2d_flat_video/` | Flat 2D storybook videos: pastel palette, rounded simple shapes, locked cute characters, visual symbols, cross-sections and time-lapse growth, karaoke subtitles, five gates |
 | `/asmr` | `skills/asmr_video/` | Photorealistic ASMR clips in phone-recording style — rain is just one trigger category, alongside six other nature-sound families (ocean waves, river/waterfall, morning forest, campfire, rice-field wind, village night), tapping/soap-cutting, and cooking sounds: Indonesian village and nature scenes, no text, natural trigger audio with no music, camera movement that follows the title's meaning, batch production with frame+audio QC |
+| `/mini-cooking` | `skills/miniature_cooking_video/` | Photorealistic miniature-cooking videos: ALL cooking equipment is toy-sized mini, ingredients stay real original size beside it as scale reference, oversized ingredients enter as small cut pieces shown beside the whole ingredient, eggs are cracked into a normal bowl then spooned in, liquids go through a tiny spoon first, cooking steps follow the real recipe order, and the dish is only served in its dish at the very end once fully cooked; five gates, per-step segment production, final-frame QC |
 
 ## Showcase — real productions made with these skills (contoh hasil nyata)
 
@@ -61,6 +64,7 @@ One best example per skill, all produced end-to-end with the exact playbooks in 
 | [Layangan Pertama di Kampung Senja](examples/color-pencil-layangan-pertama-kampung-senja.mp4) | `/color-pencil` | 31.7s · 720x1280 | Colored-pencil-on-paper drawn entirely with code: jittered multi-pass strokes, directional hatching, paper grain and line boil; a village kid's first kite falls, nearly hits a fence, then dances in the dusk sky |
 | [Benih Kecil Jadi Pohon Raksasa](examples/storybook-benih-kecil-jadi-pohon-raksasa.mp4) | `/storybook` | 29.5s · 720x1280 | Flat 2D pastel storybook: locked cute seed character grows through rain, a labelled soil/root cross-section and time-lapse into a giant tree, karaoke subtitles, loop-friendly falling seed ending |
 | [Mendaki Gunung Singgalang hujan deras](examples/asmr-mendaki-singgalang-hujan-deras.mp4) | `/asmr` | 10.0s · 720x1280 | First-person POV hiking a muddy rainforest trail in heavy rain: title-driven camera movement, matched rain physics (splashes and ripples in puddles), no text, no people, natural rain ASMR audio, frame+audio QC |
+| [Nasi goreng miniature cooking](examples/miniature-cooking-nasi-goreng.mp4) | `/mini-cooking` | 15.0s · 720x1280 · 30fps | Real-size ingredients beside a toy-sized stove, small cut pieces sauteed in the tiny wok, egg spooned from a normal bowl, rice spooned from a normal plate, soy sauce dripped via a tiny spoon, served only at the end with a whole prawn cracker as the final scale contrast |
 
 > **Honest note:** one example video per skill **is included in this repo** under [`examples/`](examples/) — click a production title above to watch it. Full production outputs and working files are not kept here; media files are excluded elsewhere by design (see `.gitignore`). The skills are the recipes; these productions are what came out of them.
 

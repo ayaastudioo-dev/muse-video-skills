@@ -1,6 +1,6 @@
 # Panduan Penggunaan — Muse Video Skills
 
-Panduan lengkap berbahasa Indonesia untuk mendapatkan, memasang, dan memakai 9 skill produksi video di repo ini. README utama repo ini berbahasa Inggris; dokumen ini adalah pendalaman versi Indonesianya.
+Panduan lengkap berbahasa Indonesia untuk mendapatkan, memasang, dan memakai 10 skill produksi video di repo ini. README utama repo ini berbahasa Inggris; dokumen ini adalah pendalaman versi Indonesianya.
 
 ---
 
@@ -14,7 +14,7 @@ Skill adalah **buku panduan kerja (playbook)** yang dimuat Muse saat dibutuhkan.
 
 Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, Muse mengerjakan video dengan caranya sendiri yang berubah-ubah. Dengan skill, setiap video mengikuti alur dan standar yang sama.
 
-### Sembilan skill di repo ini
+### Sepuluh skill di repo ini
 
 | Perintah | Format video |
 |---|---|
@@ -27,6 +27,7 @@ Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, M
 | `/color-pencil` | Video gaya gambar pensil warna di kertas: goresan bergetar, arsir, animasi line-boil — semuanya digambar dengan kode |
 | `/storybook` | Video storybook 2D flat: palet pastel, bentuk sederhana membulat, tokoh lucu terkunci, simbol visual, potongan melintang (cross-section), time-lapse pertumbuhan, subtitle karaoke |
 | `/asmr` | Klip ASMR fotorealistik gaya rekaman HP — hujan hanya satu kategori trigger, selain enam keluarga suara alam lain (ombak, sungai/air terjun, hutan pagi, api unggun, sawah/angin, malam desa), tapping/potong sabun, dan suara masak: adegan kampung dan alam Indonesia, tanpa teks, audio trigger natural tanpa musik, gerak kamera mengikuti makna judul |
+| `/mini-cooking` | Video miniature cooking fotorealistik — semua alat masak mini seukuran mainan, bahan-bahan ukuran asli di sebelahnya sebagai pembanding skala, bahan yang kebesaran masuk sebagai potongan kecil di sebelah bahan utuhnya, telur dipecah ke mangkuk normal lalu disendok, cairan lewat sendok kecil, langkah masak mengikuti urutan resep asli, masakan baru dihidangkan di wadahnya paling terakhir setelah matang |
 
 Skill-skill pembuat video berbagi pola yang sama: **checklist berkode → persetujuanmu → tabel scene → produksi → QC → paket posting**. Detail polanya ada di bagian 3.
 
@@ -247,7 +248,22 @@ Kamu:  gas
 Muse: (memproduksi 3 klip, QC frame+audio, lalu mengirim hasilnya untuk persetujuan)
 ```
 
-### 3.10 Contoh hasil nyata — satu contoh terbaik per skill
+### 3.10 `/mini-cooking` — masak mini, bahan ukuran asli
+
+**Sintaks:** `/mini-cooking <menu>`, misalnya `/mini-cooking nasi goreng`, `/mini-cooking sate 15 detik`, `/mini-cooking mie goreng 30 detik`.
+
+**Aturan skalanya yang terkunci:** semua alat masak mini seukuran mainan, tapi bahan-bahannya **ukuran asli** dan ditampilkan di sebelah alatnya sebagai pembanding skala — bahan tidak pernah ikut diskala mini, karena kalau ikut mini hasilnya cuma kelihatan seperti masak biasa yang di-zoom. Kalau bahan kebesaran, potongan kecilnya ditampilkan di sebelah bahan utuhnya dan hanya potongan kecil itu yang masuk ke wajan mini. Telur dipecah dan dikocok di mangkuk ukuran normal dulu, baru disendok sedikit-sedikit; minyak dan kecap dituang ke sendok kecil dulu, tidak pernah langsung dari botol normal ke wajan mini. Langkah masaknya mengikuti urutan resep asli (bumbu ditumis dulu, telur, bahan utama, bumbu cair belakangan), dan masakan **baru dihidangkan di wadahnya paling terakhir setelah benar-benar matang** — hasil jadi tidak dipamerkan di awal. Produksinya per segmen langkah (15 detik = 3 segmen, 30 detik = 5–6 segmen) dengan set dapur yang dikunci supaya kompor dan wajan mini tidak berubah bentuk antar-segmen, melewati lima gerbang persetujuan, dan berhenti di persetujuanmu sebelum posting.
+
+**Contoh percakapan:**
+
+```
+Kamu:  /mini-cooking nasi goreng 15 detik
+Muse: (checklist intake: menu, durasi, audio, teks langkah, sajian akhir)
+Kamu:  gas
+Muse: (Gate 1 resep berurutan → Gate 2 set terkunci → Gate 3 tabel langkah + storyboard → produksi per segmen → QC frame final → hasil untuk persetujuan)
+```
+
+### 3.11 Contoh hasil nyata — satu contoh terbaik per skill
 
 Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video beneran dari awal sampai jadi. Ini satu contoh terbaik untuk tiap skill — perhatikan teknik yang ditunjukkannya:
 
@@ -260,6 +276,7 @@ Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video bener
 - **`/color-pencil`** — [Layangan Pertama di Kampung Senja](../examples/color-pencil-layangan-pertama-kampung-senja.mp4): pensil warna di kertas digambar 100% pakai kode, line boil + hatching + paper grain.
 - **`/storybook`** — [Benih Kecil Jadi Pohon Raksasa](../examples/storybook-benih-kecil-jadi-pohon-raksasa.mp4): flat 2D pastel, benih tumbuh lewat cross-section akar dan time-lapse jadi pohon raksasa, subtitle karaoke.
 - **`/asmr`** — [Mendaki Gunung Singgalang hujan deras](../examples/asmr-mendaki-singgalang-hujan-deras.mp4): POV mendaki jalur hutan berlumpur pas hujan deras, tanpa teks/orang, audio hujan natural.
+- **`/mini-cooking`** — [Nasi goreng miniature cooking](../examples/miniature-cooking-nasi-goreng.mp4): bahan asli di sebelah kompor mainan, potongan kecil ditumis di wajan mini, telur disendok dari mangkuk normal, dihidangkan paling terakhir dengan kerupuk utuh sebagai pembanding skala.
 
 > **Catatan jujur:** satu video contoh untuk tiap skill **tersimpan di repo ini** di folder [`examples/`](../examples/) — klik judul produksinya untuk menonton. File hasil produksi lengkap dan file kerja tidak disimpan di sini; file media di tempat lain memang dikecualikan dari repo (lihat `.gitignore`). Skill adalah resepnya; produksi-produksi di atas adalah hasil yang keluar dari resep itu.
 
@@ -291,7 +308,7 @@ Skill menyebut folder dengan nama umum seperti `projects/…`, `assets/…`, dan
 
 ### 4.4 Musik dan efek suara
 
-Aturan keras di semua skill: **hanya musik/SFX berlisensi CC0 atau yang disintesis sendiri** — tidak pernah musik komersial tanpa lisensi dan tidak pernah suara comotan dari game/karya orang. Skill menyebut sumber CC0 sebagai contoh; kamu bebas menunjuk folder/library CC0 milikmu sendiri. Yang tidak boleh berubah: musik latar sesuai tema itu **wajib ada** di setiap video narasi (dengarkan aturannya di checklist) — dengan dua pengecualian yang tertulis di skill-nya masing-masing: `/storybook` melewatkan musik latar sampai kreator membukanya lagi, dan `/asmr` hanya memakai suara alam natural tanpa musik sama sekali.
+Aturan keras di semua skill: **hanya musik/SFX berlisensi CC0 atau yang disintesis sendiri** — tidak pernah musik komersial tanpa lisensi dan tidak pernah suara comotan dari game/karya orang. Skill menyebut sumber CC0 sebagai contoh; kamu bebas menunjuk folder/library CC0 milikmu sendiri. Yang tidak boleh berubah: musik latar sesuai tema itu **wajib ada** di setiap video narasi (dengarkan aturannya di checklist) — dengan dua pengecualian yang tertulis di skill-nya masing-masing: `/storybook` melewatkan musik latar sampai kreator membukanya lagi, `/asmr` hanya memakai suara alam natural tanpa musik sama sekali, dan `/mini-cooking` bawaan-nya ASMR desis masak natural tanpa musik.
 
 ### 4.5 Pemeran dan maskot itu milik kreator aslinya — buat punyamu sendiri
 
