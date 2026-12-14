@@ -33,7 +33,7 @@ bergradasi, hasilnya sama.
 2. Durasi: A=5 detik tes · B=10 detik (default) · C=15 detik
 3. Gerakan kamera: A=push-in pelan ke pita tajam (default) ·
    B=pan pelan menyapu subjek · C=diam, subjeknya yang bergerak
-4. Sumber gambar: A=generate adegan aerial fotorealistik (default) ·
+4. Sumber gambar: A=generate video aerial bergerak fotorealistik (default) ·
    B=foto/video dari kreator · C=scene 3D produksi kita yang sudah ada
 5. Audio: A=ambien natural pelan / pluck lembut (default) ·
    B=tanpa audio · C=musik CC0
@@ -47,29 +47,37 @@ Default rekomendasi: 1A 2B 3A 4A 5A 6A.
 1. **Sudut tinggi.** Kamera dari atas sekitar 30–60 derajat memandang
    subjek. Tilt-shift dari sudut mata manusia tidak menghasilkan efek
    maket — itu cuma blur biasa.
-2. **Satu pita tajam mengikuti subjek utama.** Pita fokus tipis
+2. **Subjeknya wajib bergerak beneran.** Ini video, bukan gambar yang
+   di-zoom: kendaraan lewat, orang berjalan, alat berat bekerja —
+   seperti contoh tambang dari kreator: excavator menggali, truk tambang
+   berjalan di jalan tanah, buldozer mendorong, pekerja kecil bergerak
+   di pita tajam. Gambar diam + push-in pelan saja = gagal, itu baru
+   tes efek, bukan video tilt-shift. Sumber default adalah video
+   bergerak; gambar diam hanya untuk tes efek atau preset singkat yang
+   memang diminta begitu.
+3. **Satu pita tajam mengikuti subjek utama.** Pita fokus tipis
    (horizontal, atau diagonal mengikuti jalan/sungai/rel) diletakkan
    tepat di subjek yang mau ditonjolkan: jalan dengan kendaraan,
    deretan lapak pasar, dermaga. Subjek utama tidak boleh terpotong
    blur di tengahnya.
-3. **Blur bergradasi halus, bukan garis keras.** Ketajaman memudar
+4. **Blur bergradasi halus, bukan garis keras.** Ketajaman memudar
    smoothstep dari pita tajam ke atas (latar jauh) dan ke bawah
    (foreground). Tepi mask yang keras atau halo di sekitar atap/pohon
    = gagal QC.
-4. **Saturasi naik, kontras ringan.** Warna dibuat lebih jenuh dari
+5. **Saturasi naik, kontras ringan.** Warna dibuat lebih jenuh dari
    aslinya seperti cat maket, tapi tidak neon. Resep terbukti dari
    tes pertama: saturasi ±1,38×, kontras ±1,08×, sharpen ringan pada
    pita tajam.
-5. **Gambar dasar harus tajam di mana-mana dulu.** Efek dibuat di
+6. **Gambar dasar harus tajam di mana-mana dulu.** Efek dibuat di
    post-production dari gambar/video yang tajam menyeluruh; jangan
    minta generator membuat blur-nya langsung (pita tajamnya tidak
    terkendali). Tanpa teks terbaca di gambar dasar — papan nama dan
    label dibuat polos, teks adalah artefak paling gampang ketahuan.
-6. **Gerakan pelan dan mantap.** Push-in atau pan sangat pelan menjaga
+7. **Gerakan pelan dan mantap.** Push-in atau pan sangat pelan menjaga
    ilusi maket; gerakan cepat/merayap ala drone merusaknya. Subjek
    yang bergerak (kendaraan, orang) boleh dipercepat sedikit supaya
    terasa seperti stop-motion mainan, bila dipilih di intake.
-7. **Mode shift (arsitektur) berbeda aturan.** Untuk gedung: kamera
+8. **Mode shift (arsitektur) berbeda aturan.** Untuk gedung: kamera
    tegak, perspektif dikoreksi sampai garis vertikal lurus, tanpa
    pita blur miniature kecuali kreator minta dua-duanya.
 
@@ -95,7 +103,7 @@ Default rekomendasi: 1A 2B 3A 4A 5A 6A.
 
 ## Bank subjek (jangan ulang subjek sama dalam satu batch)
 
-Kampung dengan jalan dan warung dari atas, pasar pagi, perempatan
+Tambang dengan excavator menggali dan truk tambang berjalan, kampung dengan jalan dan warung dari atas, pasar pagi, perempatan
 kota dengan kendaraan, pelabuhan dan perahu nelayan, stasiun dan
 kereta lewat, terminal bus, sawah berpetak dengan jalan desa,
 perumahan padat atap warna-warni, jembatan di atas sungai, lapangan
@@ -120,7 +128,7 @@ Status tiap gerbang hanya APPROVE / REVISE / REGENERATE.
 
 ## Produksi
 
-- Gambar dasar generate: vertikal 9:16, fotorealistik, sudut tinggi
+- Video dasar generate: vertikal 9:16, fotorealistik, sudut tinggi, subjeknya benar-benar bergerak (kendaraan/orang/alat bekerja melintasi pita tajam)
   ±45 derajat, subjek utama melintang di tengah frame, tajam dan
   detail di mana-mana, warna natural, tanpa teks/watermark. Periksa
   still-nya sebelum diproses; buang bagian gambar yang aneh (mis.
@@ -136,7 +144,7 @@ Status tiap gerbang hanya APPROVE / REVISE / REGENERATE.
 - ffprobe: 720×1280, durasi sesuai target (5/10/15 detik), ada audio
   kecuali dipilih tanpa audio.
 - Contact sheet frame MP4 final diperiksa visual: efek maket langsung
-  kerasa, pita tajam tepat di subjek utama dan tidak memotongnya,
+  kerasa, subjek benar-benar berpindah antar-frame (diam + zoom saja = gagal), pita tajam tepat di subjek utama dan tidak memotongnya,
   blur bergradasi tanpa tepi keras/halo, saturasi jenuh tapi tidak
   neon, gerakan pelan mantap, tidak ada teks terbaca.
 - Perbandingan asli vs tilt-shift wajib ada dan benar-benar

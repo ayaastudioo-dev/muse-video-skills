@@ -293,7 +293,7 @@ Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video bener
 - **`/storybook`** — [Benih Kecil Jadi Pohon Raksasa](../examples/storybook-benih-kecil-jadi-pohon-raksasa.mp4): flat 2D pastel, benih tumbuh lewat cross-section akar dan time-lapse jadi pohon raksasa, subtitle karaoke.
 - **`/asmr`** — [Mendaki Gunung Singgalang hujan deras](../examples/asmr-mendaki-singgalang-hujan-deras.mp4): POV mendaki jalur hutan berlumpur pas hujan deras, tanpa teks/orang, audio hujan natural.
 - **`/mini-cooking`** — [Nasi goreng miniature cooking](../examples/miniature-cooking-nasi-goreng.mp4): bahan asli di sebelah kompor mainan, potongan kecil ditumis di wajan mini, telur disendok dari mangkuk normal, dihidangkan paling terakhir dengan kerupuk utuh sebagai pembanding skala.
-- **`/tilt-shift`** — [Kampung jadi maket](../examples/tilt-shift-kampung-maket.mp4): jalan kampung dan warung dari atas berubah jadi maket mainan, pita tajam di jalan, blur bergradasi, push-in pelan.
+- **`/tilt-shift`** — [Kampung jadi maket](../examples/tilt-shift-kampung-maket.mp4): kampung dari atas berubah jadi maket mainan yang bergerak: bus, mobil, motor, dan orang benar-benar melintas di pita tajam jalan, blur bergradasi di atas-bawahnya.
 
 > **Catatan jujur:** satu video contoh untuk tiap skill **tersimpan di repo ini** di folder [`examples/`](../examples/) — klik judul produksinya untuk menonton. File hasil produksi lengkap dan file kerja tidak disimpan di sini; file media di tempat lain memang dikecualikan dari repo (lihat `.gitignore`). Skill adalah resepnya; produksi-produksi di atas adalah hasil yang keluar dari resep itu.
 
