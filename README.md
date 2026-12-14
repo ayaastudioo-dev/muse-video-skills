@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/f3262a7f-762d-42eb-8bb8-ec93cd3d0d93
 | `/gantipresenter` | `skills/video_presenter_replacement/` | Edits an uploaded video: replaces the on-camera presenter with a 3D animated mascot streamer, Indonesian dub + burned-in subtitles |
 | `/color-pencil` | `skills/color_pencil_video/` | Colored-pencil-on-paper videos drawn with code: jittered strokes, hatched fills, line-boil animation |
 | `/storybook` | `skills/storybook_2d_flat_video/` | Flat 2D storybook videos: pastel palette, rounded simple shapes, locked cute characters, visual symbols, cross-sections and time-lapse growth, karaoke subtitles, five gates |
-| `/asmr` | `skills/asmr_video/` | Photorealistic ASMR rain/nature clips in phone-recording style: village and nature scenes, no text and no people, natural rain audio, camera movement that follows the title's meaning, batch production with frame+audio QC |
+| `/asmr` | `skills/asmr_video/` | Photorealistic ASMR clips in phone-recording style — rain is just one trigger category, alongside river/ocean/campfire/wind, tapping/soap-cutting, and cooking sounds: Indonesian village and nature scenes, no text, natural trigger audio with no music, camera movement that follows the title's meaning, batch production with frame+audio QC |
 
 ## Showcase — real productions made with these skills (contoh hasil nyata)
 
