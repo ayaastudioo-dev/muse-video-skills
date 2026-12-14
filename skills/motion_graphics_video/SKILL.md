@@ -266,3 +266,19 @@ No slow crossfades between regular scenes.
 ## MUSIC SYNC + DISTINCT PER-POINT IMAGES (the creator, 2026-12-13)
 - Background music is SKIPPED for now (the creator, 2026-12-13: "musik latar skip dulu") until the creator reopens it; when reopened, music is beat-analysed and motion is synchronised to it: scene cuts, card entrances and per-point illustration swaps land on beats/accents; music ducks under narration; CC0/licensed-safe music only (soft instrumental/nasheed-style for religious topics).
 - Each point's illustration is a DIFFERENT image matching that point — reusing one image across points fails QC, even in samples presented as final-standard.
+
+## Anti Slop & Kebijakan Platform
+
+Aturan bersama semua skill video dalam suite ini. Berlaku di setiap produksi, termasuk slate/seri full-auto, dan dicek di QC internal sebelum video dikirim/diposting. Bila ragu ada pelanggaran: perbaiki dulu atau laporkan — jangan kirim yang melanggar.
+
+**Anti slop:**
+- Setiap video wajib punya ide dan sudut cerita sendiri. Dilarang memakai template yang sama lalu hanya mengganti judul/teks — variasi harus nyata, bukan kosmetik.
+- Fakta dicek sebelum naskah dikunci. Klaim tidak boleh dikarang atau dilebih-lebihkan; bila ada sisi sebaliknya yang material, twist jujurnya wajib masuk naskah.
+- Kualitas visual dan suara wajib lolos QC gate yang berlaku di skill ini. "Yang penting upload" bukan standar — video asal jadi tidak dikirim.
+
+**Kebijakan platform (YouTube reused/inauthentic content dan aturan sejenis di platform lain):**
+- Dilarang reupload atau kompilasi karya orang lain. Referensi hanya untuk mempelajari prinsip, tidak pernah menyalin karakter, pose, set, naskah, atau kata-kata.
+- Dilarang aset berhak cipta: musik tak berlisensi, tekstur/aset game, logo brand palsu/tiruan. Musik dan SFX hanya CC0, berlisensi jelas, atau sintesis sendiri.
+- Video dalam satu slate/seri wajib bervariasi nyata — cerita, set, hook, dan struktur berbeda — agar tidak terbaca produksi massal templated (inauthentic content).
+- Bila visual/suara hasil AI dan platform mewajibkan disclosure, paket posting wajib menginstruksikan menyalakan label AI-info/AI-generated.
+- Judul, thumbnail, dan frame pertama tidak boleh clickbait kosong: yang dijanjikan harus benar-benar ada dan dibayar di dalam video.

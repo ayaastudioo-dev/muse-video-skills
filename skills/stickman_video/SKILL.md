@@ -467,3 +467,19 @@ After a finished video is delivered, the final send choice must name the DESTINA
 
 ## B2 FINAL STANDARD — MIRIP BANGET REFERENSI (the creator, 2026-12-13)
 B2 'Kartu di Dunia' must match the Ricks Clips reference style VERY closely, not just in direction. Character = 2D card (big head, thick outline, flat torso, noodle arms/legs, face swap per beat, locked cast markers) as billboard inside a TRUE 3D world. The world is NEVER low-poly flat-colour — that was a rejected shortcut (the creator: reference does not use low-poly; maximise the VM). World = rich procedural textures (noise/dirt/roughness variation on every material per SEND CHECK), bounce lighting (key + sky + coloured fill), soft shadows, atmosphere, one dominant accent colour. Camera NEVER sits still: constant push-in (accelerating on punchline), orbit/arc, fly-through foreground wipe instead of hard cut, macro prop at table height, low-angle hero wide lens ~24mm, exactly one giant pull-back crane reveal, speed ramps, subtle dutch roll. Captions bold 1-3 words white black outline centre-bottom. Prop-as-evidence with measured proof, 'diketawain -> terbukti benar'. Principles only — never copy the reference channel's characters/poses/sets. QC compares final-MP4 frames against the reference sheets and states the remaining gap honestly; do not call a test done while it is still far from the reference.
+
+## Anti Slop & Kebijakan Platform
+
+Aturan bersama semua skill video dalam suite ini. Berlaku di setiap produksi, termasuk slate/seri full-auto, dan dicek di QC internal sebelum video dikirim/diposting. Bila ragu ada pelanggaran: perbaiki dulu atau laporkan — jangan kirim yang melanggar.
+
+**Anti slop:**
+- Setiap video wajib punya ide dan sudut cerita sendiri. Dilarang memakai template yang sama lalu hanya mengganti judul/teks — variasi harus nyata, bukan kosmetik.
+- Fakta dicek sebelum naskah dikunci. Klaim tidak boleh dikarang atau dilebih-lebihkan; bila ada sisi sebaliknya yang material, twist jujurnya wajib masuk naskah.
+- Kualitas visual dan suara wajib lolos QC gate yang berlaku di skill ini. "Yang penting upload" bukan standar — video asal jadi tidak dikirim.
+
+**Kebijakan platform (YouTube reused/inauthentic content dan aturan sejenis di platform lain):**
+- Dilarang reupload atau kompilasi karya orang lain. Referensi hanya untuk mempelajari prinsip, tidak pernah menyalin karakter, pose, set, naskah, atau kata-kata.
+- Dilarang aset berhak cipta: musik tak berlisensi, tekstur/aset game, logo brand palsu/tiruan. Musik dan SFX hanya CC0, berlisensi jelas, atau sintesis sendiri.
+- Video dalam satu slate/seri wajib bervariasi nyata — cerita, set, hook, dan struktur berbeda — agar tidak terbaca produksi massal templated (inauthentic content).
+- Bila visual/suara hasil AI dan platform mewajibkan disclosure, paket posting wajib menginstruksikan menyalakan label AI-info/AI-generated.
+- Judul, thumbnail, dan frame pertama tidak boleh clickbait kosong: yang dijanjikan harus benar-benar ada dan dibayar di dalam video.
