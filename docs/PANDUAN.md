@@ -1,6 +1,6 @@
 # Panduan Penggunaan — Muse Video Skills
 
-Panduan lengkap berbahasa Indonesia untuk mendapatkan, memasang, dan memakai 10 skill produksi video di repo ini. README utama repo ini berbahasa Inggris; dokumen ini adalah pendalaman versi Indonesianya.
+Panduan lengkap berbahasa Indonesia untuk mendapatkan, memasang, dan memakai 11 skill produksi video di repo ini. README utama repo ini berbahasa Inggris; dokumen ini adalah pendalaman versi Indonesianya.
 
 ---
 
@@ -14,7 +14,7 @@ Skill adalah **buku panduan kerja (playbook)** yang dimuat Muse saat dibutuhkan.
 
 Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, Muse mengerjakan video dengan caranya sendiri yang berubah-ubah. Dengan skill, setiap video mengikuti alur dan standar yang sama.
 
-### Sepuluh skill di repo ini
+### Sebelas skill di repo ini
 
 | Perintah | Format video |
 |---|---|
@@ -28,6 +28,7 @@ Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, M
 | `/storybook` | Video storybook 2D flat: palet pastel, bentuk sederhana membulat, tokoh lucu terkunci, simbol visual, potongan melintang (cross-section), time-lapse pertumbuhan, subtitle karaoke |
 | `/asmr` | Klip ASMR fotorealistik gaya rekaman HP — hujan hanya satu kategori trigger, selain enam keluarga suara alam lain (ombak, sungai/air terjun, hutan pagi, api unggun, sawah/angin, malam desa), tapping/potong sabun, dan suara masak: adegan kampung dan alam Indonesia, tanpa teks, audio trigger natural tanpa musik, gerak kamera mengikuti makna judul |
 | `/mini-cooking` | Video miniature cooking fotorealistik — semua alat masak mini seukuran mainan, bahan-bahan ukuran asli di sebelahnya sebagai pembanding skala, bahan yang kebesaran masuk sebagai potongan kecil di sebelah bahan utuhnya, telur dipecah ke mangkuk normal lalu disendok, cairan lewat sendok kecil, langkah masak mengikuti urutan resep asli, masakan baru dihidangkan di wadahnya paling terakhir setelah matang |
+| `/tilt-shift` | Video efek tilt-shift miniature — kampung, kota, pasar, atau pelabuhan dari sudut tinggi dibuat terlihat seperti maket mainan: satu pita tajam tipis mengikuti subjek utama, blur bergradasi halus ke atas-bawah, saturasi naik seperti cat maket, push-in pelan, gambar perbandingan asli vs tilt-shift sebagai bukti QC; termasuk mode shift untuk koreksi perspektif arsitektur |
 
 Skill-skill pembuat video berbagi pola yang sama: **checklist berkode → persetujuanmu → tabel scene → produksi → QC → paket posting**. Detail polanya ada di bagian 3.
 
@@ -263,7 +264,22 @@ Kamu:  gas
 Muse: (Gate 1 resep berurutan → Gate 2 set terkunci → Gate 3 tabel langkah + storyboard → produksi per segmen → QC frame final → hasil untuk persetujuan)
 ```
 
-### 3.11 Contoh hasil nyata — satu contoh terbaik per skill
+### 3.11 `/tilt-shift` — dunia nyata jadi maket mainan
+
+**Sintaks:** `/tilt-shift <subjek>`, misalnya `/tilt-shift kampung dari atas`, `/tilt-shift pasar pagi 10 detik`, `/tilt-shift pelabuhan sore`.
+
+**Cara kerjanya:** tilt-shift aslinya dua gerakan lensa khusus — *shift* mengoreksi perspektif gedung, *tilt* memiringkan bidang fokus. Skill ini memakai tilt untuk efek miniature: subjek diambil dari sudut tinggi, satu pita tajam tipis diletakkan tepat di subjek utama (jalan, lapak pasar, dermaga), blur memudar bergradasi halus ke atas dan ke bawah pita itu, saturasi dinaikkan seperti cat maket, lalu kamera push-in sangat pelan. Otak membaca blur tipis itu sebagai objek kecil yang difoto dari dekat, jadi kampung beneran pun terasa seperti diorama. Efeknya dibuat di post-production dari gambar dasar yang tajam menyeluruh (bukan blur hasil generate, supaya pita tajamnya terkendali), selalu disertai gambar perbandingan asli vs tilt-shift sebagai bukti, dan melewati lima gerbang persetujuan. Bisa juga dipakai sebagai preset establishing shot di dalam produksi skill lain.
+
+**Contoh percakapan:**
+
+```
+Kamu:  /tilt-shift kampung dari atas 10 detik
+Muse: (checklist intake: subjek, durasi, gerakan kamera, sumber gambar, audio, label teks)
+Kamu:  gas
+Muse: (Gate 1 subjek + posisi pita tajam → Gate 2 gambar dasar → Gate 3 storyboard + perbandingan → produksi efek → QC frame final → hasil untuk persetujuan)
+```
+
+### 3.12 Contoh hasil nyata — satu contoh terbaik per skill
 
 Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video beneran dari awal sampai jadi. Ini satu contoh terbaik untuk tiap skill — perhatikan teknik yang ditunjukkannya:
 
@@ -277,6 +293,7 @@ Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video bener
 - **`/storybook`** — [Benih Kecil Jadi Pohon Raksasa](../examples/storybook-benih-kecil-jadi-pohon-raksasa.mp4): flat 2D pastel, benih tumbuh lewat cross-section akar dan time-lapse jadi pohon raksasa, subtitle karaoke.
 - **`/asmr`** — [Mendaki Gunung Singgalang hujan deras](../examples/asmr-mendaki-singgalang-hujan-deras.mp4): POV mendaki jalur hutan berlumpur pas hujan deras, tanpa teks/orang, audio hujan natural.
 - **`/mini-cooking`** — [Nasi goreng miniature cooking](../examples/miniature-cooking-nasi-goreng.mp4): bahan asli di sebelah kompor mainan, potongan kecil ditumis di wajan mini, telur disendok dari mangkuk normal, dihidangkan paling terakhir dengan kerupuk utuh sebagai pembanding skala.
+- **`/tilt-shift`** — [Kampung jadi maket](../examples/tilt-shift-kampung-maket.mp4): jalan kampung dan warung dari atas berubah jadi maket mainan, pita tajam di jalan, blur bergradasi, push-in pelan.
 
 > **Catatan jujur:** satu video contoh untuk tiap skill **tersimpan di repo ini** di folder [`examples/`](../examples/) — klik judul produksinya untuk menonton. File hasil produksi lengkap dan file kerja tidak disimpan di sini; file media di tempat lain memang dikecualikan dari repo (lihat `.gitignore`). Skill adalah resepnya; produksi-produksi di atas adalah hasil yang keluar dari resep itu.
 
