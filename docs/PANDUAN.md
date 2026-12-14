@@ -257,9 +257,9 @@ Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video bener
 - **`/motion` — ["Cara Membuat Motion Grafis"](../examples/motion-cara-membuat-motion-grafis.mp4)** (99,47 detik, 1080x1920). Penjelasan motion graphics resolusi penuh yang melewati kelima gerbang persetujuan. Perhatikan: presenter maskot yang terkunci dan tidak berubah rupa, tipografi kinetik, dan subtitle stiker kata per kata.
 - **`/onthel` — [Tes gowes keliling kampung](../examples/onthel-keliling-kampung.mp4)** (10,0 detik, 720x1280). Gowes santai dari kampung menuju sawah berpetak. Perhatikan detail sepedanya: roda berjari-jari yang berputar dengan pedal dan kaki yang sinkron, plus kamera ikuti bergaya game.
 - **`/gantipresenter` — [Edit PhoneBot](../examples/gantipresenter-phonebot.mp4)** (58,4 detik). Video presenter yang sudah ada diedit ulang: presenter aslinya diganti maskot animasi 3D yang berperan sebagai streamer, audio diganti dubbing Bahasa Indonesia, subtitle dibakar ke video. Hasilnya diverifikasi frame demi frame — tidak ada satu pun sisa presenter asli yang bocor.
-- **`/color-pencil` — belum ada contoh di repo ini.** Produksi showcase pertamanya masih ditunggu. Baris ini akan diisi begitu contoh pertamanya jadi — kami tidak mengarang contoh yang belum ada.
-- **`/storybook` — belum ada contoh di repo ini.** Skill ini masih baru; produksi showcase pertamanya masih ditunggu.
-- **`/asmr` — belum ada contoh di repo ini.** Klip contohnya sudah ada dan dipakai produksi, tapi belum ditambahkan ke folder `examples/` repo ini.
+- **`/color-pencil`** — [Layangan Pertama di Kampung Senja](../examples/color-pencil-layangan-pertama-kampung-senja.mp4): pensil warna di kertas digambar 100% pakai kode, line boil + hatching + paper grain.
+- **`/storybook`** — [Benih Kecil Jadi Pohon Raksasa](../examples/storybook-benih-kecil-jadi-pohon-raksasa.mp4): flat 2D pastel, benih tumbuh lewat cross-section akar dan time-lapse jadi pohon raksasa, subtitle karaoke.
+- **`/asmr`** — [Mendaki Gunung Singgalang hujan deras](../examples/asmr-mendaki-singgalang-hujan-deras.mp4): POV mendaki jalur hutan berlumpur pas hujan deras, tanpa teks/orang, audio hujan natural.
 
 > **Catatan jujur:** satu video contoh untuk tiap skill **tersimpan di repo ini** di folder [`examples/`](../examples/) — klik judul produksinya untuk menonton. File hasil produksi lengkap dan file kerja tidak disimpan di sini; file media di tempat lain memang dikecualikan dari repo (lihat `.gitignore`). Skill adalah resepnya; produksi-produksi di atas adalah hasil yang keluar dari resep itu.
 
