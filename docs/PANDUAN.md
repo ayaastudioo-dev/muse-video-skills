@@ -18,7 +18,7 @@ Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, M
 
 | Perintah | Format video |
 |---|---|
-| `/roblox` | Video 3D gaya Roblox (Three.js): narasi POV orang pertama + dialog bersuara, pemeran blocky yang terkunci |
+| `/roblox` | Video 3D gaya Roblox (Three.js): narasi POV orang pertama + dialog bersuara, pemeran blocky yang terkunci, standar set padat ROBLOX PADAT (plastik blocky ber-studs, tiga lapis kedalaman — tekstur realistis adalah gagal QC) |
 | `/stickman` | Video stickman yang digambar murni dengan kode (Canvas 2D), dua mode: B1 garis minimal di kertas, B2 tokoh kartu berwarna di dunia berlayer |
 | `/motion` | Video motion graphics penjelasan (Remotion): tipografi kinetik, vektor SVG orisinal, presenter maskot terkunci, 5 gerbang persetujuan |
 | `/onthel` | Video 3D gaya sepeda onthel: kampung kecil Indonesia, pengendara low-poly berproporsi manusia, sepeda klasik detail |
@@ -92,6 +92,8 @@ Yang perlu kamu siapkan: judul/topik, pilihan pada checklist, dan persetujuan di
 **Sintaks:** `/roblox <judul atau topik>`
 
 **Alurnya:** checklist berkode (tema, format naskah POV + dialog, durasi, musik, pemeran) → tabel scene → render 3D (Three.js) → QC → video + paket posting. Pemeran dan suaranya terkunci antarvideo, jadi serimu konsisten. Musik latar sesuai tema wajib ada.
+
+**Standar setnya terkunci ROBLOX PADAT:** dunianya tetap Roblox beneran — blocky, plastik flat, studs di permukaan — tapi set-nya padat tiga lapis kedalaman (props di foreground, warung/tiang kabel/jemuran di tengah, deretan rumah berjendela menyala + kabut di belakang), lighting sinematik, dan latar yang hidup. Tekstur realistis (serat kayu, bata, tanah kotor) justru gagal QC di skill ini, karena begitu teksturnya kaya, hasilnya berhenti terlihat seperti Roblox. Kayanya di kepadatan dan atmosfer, bukan di tekstur.
 
 **Contoh percakapan:**
 
@@ -284,6 +286,7 @@ Muse: (Gate 1 subjek + posisi pita tajam → Gate 2 gambar dasar → Gate 3 stor
 Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video beneran dari awal sampai jadi. Ini satu contoh terbaik untuk tiap skill — perhatikan teknik yang ditunjukkannya:
 
 - **`/roblox` — ["Ada yang Ikut Jaga di Pos Ronda", Part 1](../examples/roblox-ikut-jaga-part1.mp4)** (55,0 detik, 720x1280, 30fps). Pembuka seri horor desa 3 bagian. Perhatikan: narasi POV orang pertama yang menyambung ke dialog bersuara, suara tokoh yang terkunci, caption stiker kinetik per kata, dan musik tema yang wajib ada — semua ciri khas pipeline /roblox murni.
+- **`/roblox` — [Tes Roblox Padat di pos ronda](../examples/roblox-padat-pos-ronda.mp4)** (5,25 detik, 720x1280, 30fps). Perhatikan standar set ROBLOX PADAT-nya: dunia plastik blocky ber-studs, jalan kampung malam yang padat tiga lapis (pos ronda, warung, tiang kabel, jemuran, rumah kosong), lighting sinematik, dan latar yang hidup — padat, bukan bertekstur realistis.
 - **`/hidup` — ["Penjaga Terakhir", Part 3 seri yang sama](../examples/hidup-ikut-jaga-part3.mp4)** (56,5 detik, 720x1280). Ini penerapan penuh pertama overlay /hidup di atas /roblox. Perhatikan: tokoh bernapas dan berkedip, ada jeda reaksi sebelum merespons, ambien malam yang hidup, dan properti yang ingat keadaannya antaradegan — bandingkan rasanya dengan Part 1 yang belum memakai /hidup.
 - **`/stickman` — [Tes Pos Ronda stickman v2](../examples/stickman-pos-ronda-v2.mp4)** (29,12 detik, 720x1280). Cerita jaga malam bergaya garis minimal yang digambar murni dengan kode. Perhatikan sistem kamera 2D-nya: pergantian framing wide / medium / close-up / macro yang membuat gambar sederhana tetap terasa sinematik.
 - **`/motion` — ["Cara Membuat Motion Grafis"](../examples/motion-cara-membuat-motion-grafis.mp4)** (99,47 detik, 1080x1920). Penjelasan motion graphics resolusi penuh yang melewati kelima gerbang persetujuan. Perhatikan: presenter maskot yang terkunci dan tidak berubah rupa, tipografi kinetik, dan subtitle stiker kata per kata.
@@ -345,7 +348,7 @@ Keempat hal ini akan kamu temui di semua skill. Ini bukan birokrasi; masing-masi
 
 - **Asset Gate (gerbang aset).** Sebelum tabel scene dikunci dan sebelum render apa pun, Muse menyusun `ASSET-CHECKLIST.md` khusus video itu: daftar aset satu per satu (tokoh, properti, latar) dengan status ADA/BELUM. Yang BELUM harus dibangun dan dibuktikan lewat gambar uji **sebelum** render. Tujuannya: tidak ada lagi kejadian "sudah render, ternyata aset X tidak ada".
 - **Isaac Check.** Tiga disiplin anti "kelihatan AI": (1) identitas tokoh hanya satu dan terkunci — tidak ada lembar tebakan banyak pose; (2) kalau gambar referensi bertentangan dengan teks adegan, **gambar yang menang** — referensinya yang diperbaiki, bukan teksnya diakali; (3) setiap beat wajib menyebut kameranya sebagai **sudut · lensa · cahaya** — kata "cinematic" bukan spesifikasi kamera.
-- **Send Check.** Tiga cek dari sisi bahan, cahaya, kamera: (1) **bahan** — tidak ada warna flat; setiap material diberi variasi noise/kotoran/kekasaran, karena permukaan asli tidak ada yang mulus sempurna; (2) **cahaya** — cahaya harus memantul: satu sumber kunci + cahaya langit + pantulan berwarna dari permukaan sekitar (prinsipnya, diterapkan sesuai kemampuan pipeline masing-masing); (3) **kamera** — ketinggian setara mata (±1,6 m) sebagai bawaan untuk adegan POV/pembuka, memandang *ke dalam* ruang, bukan kamera melayang yang datar.
+- **Send Check.** Tiga cek dari sisi bahan, cahaya, kamera: (1) **bahan** — tidak ada warna flat; setiap material diberi variasi noise/kotoran/kekasaran, karena permukaan asli tidak ada yang mulus sempurna (satu pengecualian terkunci: `/roblox` mengganti poin bahan ini dengan ROBLOX PADAT — plastik flat ber-studs + set padat tiga lapis, karena tekstur realistis membuatnya berhenti terlihat seperti Roblox); (2) **cahaya** — cahaya harus memantul: satu sumber kunci + cahaya langit + pantulan berwarna dari permukaan sekitar (prinsipnya, diterapkan sesuai kemampuan pipeline masing-masing); (3) **kamera** — ketinggian setara mata (±1,6 m) sebagai bawaan untuk adegan POV/pembuka, memandang *ke dalam* ruang, bukan kamera melayang yang datar.
 - **Overlay HIDUP.** Kehidupan ada di *antara* aksi besar: napas dan kedipan tokoh, jeda reaksi sebelum merespons, gerakan ambien dunia, kamera yang bernapas, tiga lapis suara hidup, dan properti yang ingat keadaannya. Di QC ada cek khusus: ditonton tanpa suara, tidak boleh ada 3 detik yang terasa mati (kecuali beat hening yang memang disengaja).
 
 Konsekuensi praktis buatmu: Muse akan sering berhenti untuk checklist, tabel scene, dan laporan QC yang jujur — termasuk melaporkan kekurangan hasil apa adanya. Itu memang desainnya.

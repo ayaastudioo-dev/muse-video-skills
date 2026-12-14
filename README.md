@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/f3262a7f-762d-42eb-8bb8-ec93cd3d0d93
 
 | Command | Skill folder | What it makes |
 |---|---|---|
-| `/roblox` | `skills/roblox_video/` | Roblox-style 3D vertical videos (Three.js): first-person POV narration + voiced dialog, locked blocky cast, 8 themes |
+| `/roblox` | `skills/roblox_video/` | Roblox-style 3D vertical videos (Three.js): first-person POV narration + voiced dialog, locked blocky cast, locked dense-set standard (ROBLOX PADAT — blocky plastic + studs, three layered depth planes, realistic textures are a QC fail), 8 themes |
 | `/stickman` | `skills/stickman_video/` | Stickman videos drawn entirely with code (Canvas 2D) in two modes: B1 minimal line art on paper, or B2 filled card characters in a coloured layered world with bold 1–3-word captions and a never-still camera |
 | `/motion` | `skills/motion_graphics_video/` | Motion-graphics explainers in Remotion: kinetic typography, original SVG vectors, a locked mascot presenter, five approval gates |
 | `/onthel` | `skills/onthel_video/` | Onthel-style 3D videos: Indonesian small-town world with a locked rich-environment standard (textured, layered sets — only rider/bike stay stylized), human-proportioned low-poly riders on detailed classic bicycles |
@@ -59,6 +59,7 @@ One best example per skill, all produced end-to-end with the exact playbooks in 
 | Production | Skill(s) | Format | What it demonstrates |
 |---|---|---|---|
 | ["Ada yang Ikut Jaga di Pos Ronda" — Part 1](examples/roblox-ikut-jaga-part1.mp4) | `/roblox` | 55.0s · 720x1280 · 30fps | The opener of a 3-part village-horror series: first-person POV narration with voiced dialog, locked character voices, kinetic sticker captions, mandatory theme music |
+| [Roblox Padat night-watch test](examples/roblox-padat-pos-ronda.mp4) | `/roblox` | 5.25s · 720x1280 · 30fps | The locked ROBLOX PADAT set standard: blocky plastic world with studs, dense three-layer village street (night-watch post, small shop, utility poles, laundry, empty house), cinematic light and living background motion — dense, not textured |
 | ["Penjaga Terakhir" — Part 3 of the same series](examples/hidup-ikut-jaga-part3.mp4) | `/roblox` + `/hidup` | 56.5s · 720x1280 · 30fps | The /hidup overlay's first full application on top of /roblox: breathing and blinking, reaction delays, living night ambience, props that keep their state across beats |
 | [Pos Ronda stickman test v2](examples/stickman-pos-ronda-v2.mp4) | `/stickman` | 29.12s · 720x1280 | A minimal line-art night-watch story drawn purely with code, shot with the 2D camera system (wide / medium / close-up / macro) |
 | ["Cara Membuat Motion Grafis"](examples/motion-cara-membuat-motion-grafis.mp4) | `/motion` | 99.47s · 1080x1920 | A full-resolution motion-graphics explainer: locked mascot presenter, kinetic typography, word-by-word sticker subtitles, all five approval gates |
@@ -79,7 +80,7 @@ All skills share one quality stack, developed from real production failures:
 0. **Gate System (all skills)** — every skill runs five named approval gates adapted to its own pipeline (checklist/intake → assets & character → scene table **with storyboard images** → production → final QC). No gate is skipped or auto-approved; the user answers APPROVE, REVISE, or REGENERATE at each one. Exception: `/motion`'s storyboard gate presents a single preview image instead of a per-scene storyboard sheet, because its stage is the same static shot in every scene.
 1. **Asset Gate** — before any scene table or render, a per-video `ASSET-CHECKLIST.md` lists every needed asset item-by-item as present/missing; every missing item is built and verified on a read-back still *before* rendering. No more "rendered already, turns out X doesn't exist".
 2. **Isaac Check** — anti-"looks AI" discipline: one locked character identity (never a guessing sheet), the reference image wins over contradicting text, and every beat names its camera as *angle · lens · light* — "cinematic" is not a camera spec.
-3. **Send Check** — materials, light, camera: no flat colours (every material gets noise/dirt/roughness variation), light must bounce (key + sky + coloured bounce fill), camera at eye level looking *into* the space.
+3. **Send Check** — materials, light, camera: no flat colours (every material gets noise/dirt/roughness variation), light must bounce (key + sky + coloured bounce fill), camera at eye level looking *into* the space. One locked exception: `/roblox` replaces the materials point with ROBLOX PADAT — flat plastic + studs + dense three-layer sets, because realistic textures stop reading as Roblox.
 4. **HIDUP overlay** — life lives between the big actions: breath and blink cycles, reaction delay, ambient world motion, a breathing camera, three layers of living sound, and props that remember their state.
 
 Plus standing rules across the suite: theme-matched background music is mandatory (CC0 or synthesised only), kinetic per-word sticker subtitles with no background panel, honest QC that separates technical checks from actually watching the result, and a ready-to-post package (title, description, hashtags) with every finished video.
