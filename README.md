@@ -22,6 +22,8 @@ https://github.com/user-attachments/assets/40996adc-c3bd-44f7-8f16-f45b1eaf41df
 
 https://github.com/user-attachments/assets/70ec8414-d6bb-4667-a39b-19ef3327014d
 
+**`/asmr`** — [asmr-mendaki-singgalang-hujan-deras.mp4](examples/snippets/asmr-mendaki-singgalang-hujan-deras.mp4) (8-second preview)
+
 
 ## Documentation / Dokumentasi
 
