@@ -1,6 +1,6 @@
 # Color Pencil Video (/color-pencil)
 
-## GATE SYSTEM — semua skill pakai Gate (Bung's order, 2026-12-09: "semua skill harus ada Gate nya")
+## GATE SYSTEM — semua skill pakai Gate (the creator's order, 2026-12-09: "semua skill harus ada Gate nya")
 
 SUPERSEDES any earlier "no gates / lighter flow / no five SOP gates" statement in this skill. This pipeline now runs the five named gates below, adapted to its own workflow (not copied blindly from /motion). Rules for every gate:
 - Run the gates IN ORDER and never skip, auto-approve, or bypass one. Present the gate package, then WAIT for the user.
@@ -19,7 +19,7 @@ SUPERSEDES any earlier "no gates / lighter flow / no five SOP gates" statement i
 - Start this workflow when the user sends `/color-pencil` followed by a video title/topic, or says "bikin video pensil warna" plus a title.
 - This is a hand-drawn-look 2D video pipeline: every frame is drawn with CODE (Canvas 2D rendered headlessly, the same engine family as `/stickman`) but finished to look like a **colored-pencil drawing on paper** — visible pencil strokes, hatched shading, paper grain, colors that never fully cover the paper.
 - It is NOT generative video and uses no video-generation credits. All drawings are original code drawings; never trace or copy an existing artist's work, character, or a copyrighted illustration.
-- Flow mirrors `/stickman`: two-step coded intake, scene table, preview gate for longer videos, three separate QC checks, delivery with the universal posting package — formalised as this skill's own five-gate system (see GATE SYSTEM below, added 2026-12-09 at Bung's order), not a copy of /motion's SOP gates.
+- Flow mirrors `/stickman`: two-step coded intake, scene table, preview gate for longer videos, three separate QC checks, delivery with the universal posting package — formalised as this skill's own five-gate system (see GATE SYSTEM below, added 2026-12-09 at the creator's order), not a copy of /motion's SOP gates.
 
 ## Art direction — colored pencil on paper (locked)
 
@@ -81,5 +81,5 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 - Delivery: finished MP4 + universal posting package (hook title, 1–3 sentence description ending in the engagement CTA, 5–10 hashtags incl. **#build_with_muse**), honest QC notes, then ask Kirim / Jangan kirim for the n8n webhook per the standing rule (except where the user has given a standing send instruction for a series).
 - QC is three separate checks, never merged: technical (ffprobe, frame integrity), creative (watch the actual video: does it READ as colored pencil, does the boil feel alive not noisy, expressions land), user approval.
 
-## SEND DESTINATION RULE (Bung, 2026-12-13)
-After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present **Kirim ke Paham60Detik**, **Kirim ke Roblox**, and **Jangan kirim** as the options. Each destination has its own n8n webhook; never mix them up. Send only to the destination Bung picks, and report the HTTP status and post ID back.
+## SEND DESTINATION RULE (the creator, 2026-12-13)
+After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present each destination by name (e.g. **Kirim ke <Destination A>**, **Kirim ke <Destination B>**) plus **Jangan kirim** as the options. Each destination has its own webhook; never mix them up. Send only to the destination the creator picks, and report the HTTP status and post ID back.

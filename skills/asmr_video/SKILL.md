@@ -1,18 +1,17 @@
 # ASMR Video (/asmr)
 
-Skill video ASMR hujan fotorealistik Habibi. Dibuat 2026-12-13 atas perintah
-Habibi ("tambahin jadi skill kita ya /asmr") setelah contoh pertama
-`~/workspace/your_files/asmr-hujan/asmr-hujan-teras-kampung-contoh.mp4`
+Skill video ASMR hujan fotorealistik. Dibuat 2026-12-13 atas perintah
+kreator ("tambahin jadi skill kita ya /asmr") setelah contoh pertama
 (720×1280, 10 detik, teras kampung + atap seng + halaman tanah basah)
-dibuat sebagai jawaban referensi ASMR hujan @abdullahridhos di Threads
-(template "t2" di akun Muse lain: batch video hujan acak untuk FB Pro).
+dibuat mengikuti referensi format ASMR hujan yang beredar di media sosial
+(batch video hujan acak untuk halaman video pendek).
 
 ## Pemicu
 
 - `/asmr` + tema/jumlah, mis. `/asmr 6 video acak`, `/asmr sawah mendung`,
   `/asmr malam atap seng`.
 - Tanpa detail: tawarkan checklist intake singkat (kode di bawah), tunggu
-  jawaban Habibi atau "gas" untuk rekomendasi default.
+  jawaban kreator atau "gas" untuk rekomendasi default.
 
 ## Intake (kode)
 
@@ -30,9 +29,9 @@ dibuat sebagai jawaban referensi ASMR hujan @abdullahridhos di Threads
 
 Default rekomendasi: 1C 2A 3B 4A 5A 6A.
 
-## Kamera mengikuti judul (Habibi, 2026-12-13)
+## Kamera mengikuti judul (kreator, 2026-12-13)
 
-Gerak kamera ditentukan makna judul/tema yang Habibi kasih, bukan default
+Gerak kamera ditentukan makna judul/tema yang kreator kasih, bukan default
 diam. Judul menang atas kode kamera intake; kalau kode yang dipilih
 bertentangan dengan judul, tanyakan dulu sebelum generate.
 
@@ -40,8 +39,8 @@ bertentangan dengan judul, tanyakan dulu sebelum generate.
   bersepeda, berlayar): kamera POV orang pertama bergerak maju mengikuti
   aktivitasnya, seperti mata pelakunya — cone/pohon/batu lewat di samping,
   goyangan handheld ritme langkah. Orang tetap tidak terlihat (aturan tanpa
-  orang berlaku) kecuali Habibi eksplisit minta ada orangnya.
-  Contoh: "/asmr Marathon di atas Jembatan Barelang" dan "/asmr Mendaki
+  orang berlaku) kecuali kreator eksplisit minta ada orangnya.
+  Contoh: "/asmr Marathon di atas jembatan" dan "/asmr Mendaki
   Gunung di tengah hujan" → POV maju mengikuti rute/tanjakan.
 - **Judul landscape/pemandangan** (landscape, pemandangan, panorama):
   kamera pan pelan kiri-kanan menyapu pemandangan, handheld halus.
@@ -61,7 +60,7 @@ hujan, warna oversaturated, kamera melayang terlalu mulus.
   watermark, logo. Teks adalah sumber artefak AI paling gampang ketahuan.
 - **Tanpa orang dan hewan**: tidak ada tangan/kaki nyempil di tepi frame.
 - **Cuaca konsisten**: langit mendung kelabu natural saat hujan deras;
-  dilarang sunset cerah/neon kecuali Habibi minta eksplisit. Malam = satu
+  dilarang sunset cerah/neon kecuali kreator minta eksplisit. Malam = satu
   sumber lampu hangat realistis, bukan neon warna-warni.
 - **Fisika hujan sepadan**: garis hujan di udara, cipratan + riak cincin di
   genangan, tetesan/aliran dari atap, dan gerakan daun kena hujan harus satu
@@ -94,9 +93,9 @@ hujan, warna oversaturated, kamera melayang terlalu mulus.
   asli, bukan sinematik berlebihan", aturan realisme di atas yang relevan,
   dan audio: "suara hujan natural ASMR saja (tetesan atap/cipratan sesuai
   adegan), tanpa musik, tanpa suara orang".
-- Batch: maksimal 6 video per pesan Habibi. Kalau satu adegan gagal,
+- Batch: maksimal 6 video per pesan kreator. Kalau satu adegan gagal,
   laporkan apa adanya, jangan diam-diam mengganti tema.
-- Simpan hasil ke `~/workspace/your_files/asmr-hujan/` dengan nama
+- Simpan hasil ke folder output proyekmu (mis. `projects/asmr-hujan/`) dengan nama
   `asmr-hujan-<adegan>-<n>.mp4`.
 
 ## QC wajib sebelum kirim
@@ -115,7 +114,7 @@ hujan, warna oversaturated, kamera melayang terlalu mulus.
 - Kirim video sebagai lampiran + caption siap salin + hashtag secukupnya
   (mis. #asmrhujan #suarahujan #hujan #asmrindonesia) — caption tidak
   mengklaim rekaman asli; label AI-generated dipakai saat posting.
-- Berhenti di approval Habibi. Jangan posting, menjadwalkan, atau mengirim
+- Berhenti di approval kreator. Jangan posting, menjadwalkan, atau mengirim
   ke webhook/platform mana pun tanpa ACC eksplisit di chat.
-- Jadwal upload (mis. per jam untuk FB Pro) hanya dibuat bila Habibi minta,
+- Jadwal upload (mis. per jam untuk halaman video pendek) hanya dibuat bila kreator minta,
   dan posting tetap keputusan dia.

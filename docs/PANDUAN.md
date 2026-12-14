@@ -1,6 +1,6 @@
 # Panduan Penggunaan — Muse Video Skills
 
-Panduan lengkap berbahasa Indonesia untuk mendapatkan, memasang, dan memakai 7 skill produksi video di repo ini. README utama repo ini berbahasa Inggris; dokumen ini adalah pendalaman versi Indonesianya.
+Panduan lengkap berbahasa Indonesia untuk mendapatkan, memasang, dan memakai 9 skill produksi video di repo ini. README utama repo ini berbahasa Inggris; dokumen ini adalah pendalaman versi Indonesianya.
 
 ---
 
@@ -14,7 +14,7 @@ Skill adalah **buku panduan kerja (playbook)** yang dimuat Muse saat dibutuhkan.
 
 Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, Muse mengerjakan video dengan caranya sendiri yang berubah-ubah. Dengan skill, setiap video mengikuti alur dan standar yang sama.
 
-### Tujuh skill di repo ini
+### Sembilan skill di repo ini
 
 | Perintah | Format video |
 |---|---|
@@ -25,8 +25,10 @@ Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, M
 | `/hidup` | Lapisan "dunia hidup" (overlay) untuk skill lain: tokoh bernapas/berkedip, dunia bergerak sendiri, suara hidup, properti yang ingat keadaannya |
 | `/gantipresenter` | Mengedit video yang kamu unggah: presenter aslinya diganti maskot animasi 3D, plus dubbing Indonesia dan subtitle bakar |
 | `/color-pencil` | Video gaya gambar pensil warna di kertas: goresan bergetar, arsir, animasi line-boil — semuanya digambar dengan kode |
+| `/storybook` | Video storybook 2D flat: palet pastel, bentuk sederhana membulat, tokoh lucu terkunci, simbol visual, potongan melintang (cross-section), time-lapse pertumbuhan, subtitle karaoke |
+| `/asmr` | Klip ASMR hujan/alam fotorealistik gaya rekaman HP: adegan kampung dan alam, tanpa teks dan tanpa orang, audio hujan natural, gerak kamera mengikuti makna judul |
 
-Keenam skill pembuat video berbagi pola yang sama: **checklist berkode → persetujuanmu → tabel scene → produksi → QC → paket posting**. Detail polanya ada di bagian 3.
+Skill-skill pembuat video berbagi pola yang sama: **checklist berkode → persetujuanmu → tabel scene → produksi → QC → paket posting**. Detail polanya ada di bagian 3.
 
 ---
 
@@ -43,7 +45,7 @@ Keenam skill pembuat video berbagi pola yang sama: **checklist berkode → perse
 1. **Unduh repo ini.** Pilih salah satu:
    - Clone: `git clone <alamat-repo-ini>` di folder mana pun, atau
    - Download ZIP dari halaman GitHub repo ini lalu ekstrak.
-2. **Salin folder skill yang kamu mau.** Di dalam repo ada folder `skills/` berisi 7 folder skill. Salin folder yang kamu butuhkan (boleh semuanya) ke direktori custom skills di workspace Muse-mu:
+2. **Salin folder skill yang kamu mau.** Di dalam repo ada folder `skills/` berisi 9 folder skill. Salin folder yang kamu butuhkan (boleh semuanya) ke direktori custom skills di workspace Muse-mu:
    ```
    ~/workspace/custom-skills/
    ```
@@ -215,7 +217,37 @@ Kamu:  1A 2B
 Muse: (mengirim tabel scene untuk persetujuan)
 ```
 
-### 3.8 Contoh hasil nyata — satu contoh terbaik per skill
+### 3.8 `/storybook` — video storybook 2D flat
+
+**Sintaks:** `/storybook <judul atau topik>`
+
+**Alurnya:** lima gerbang persetujuan (Story → Character → Storyboard berupa lembar gambar per scene → Production/Preview → Final QC), tidak pernah dilewati atau disetujui otomatis. Gayanya: palet pastel, bentuk sederhana membulat, lingkungan bersih tidak ramai, tokoh lucu minim detail dengan penanda identitas dan warna yang terkunci antar-scene, simbol visual yang jelas (matahari, bukit, rumah, jalan, properti), potongan melintang untuk penjelasan, dan kompresi waktu time-lapse untuk pertumbuhan/penuaan. Hook di 1–3 detik pertama, satu beat tiap 5–8 detik, kamera zoom/pan pelan dengan easing dan parallax — tidak pernah diam kaku. Subtitle dibakar dengan highlight karaoke, SFX wajib berlisensi CC0, dan materi penjelasan yang bisa dibaca ditampilkan frontal tegak lurus 1,5–2 detik. Cocok untuk cerita dan edukasi yang lembut dan ramah anak/keluarga.
+
+**Contoh percakapan:**
+
+```
+Kamu:  /storybook Siklus Hidup Kupu-Kupu
+Muse: (checklist berkode, lalu GATE 1 — STORY: naskah per scene)
+Kamu:  APPROVE
+Muse: GATE 2 — CHARACTER: (desain tokoh terkunci untuk persetujuan)
+```
+
+### 3.9 `/asmr` — klip ASMR hujan/alam fotorealistik
+
+**Sintaks:** `/asmr <tema atau jumlah>`, misalnya `/asmr 6 video acak`, `/asmr sawah mendung`, `/asmr malam atap seng`.
+
+**Alurnya berbeda dari skill cerita:** ini produksi klip suasana, bukan narasi. Tanpa detail, Muse menawarkan checklist intake singkat (jumlah, adegan, intensitas hujan, waktu, kamera, durasi) — balas kode atau `gas` untuk rekomendasi bawaan. Maksimal 6 video per pesan. Aturan kerasnya: **tanpa teks sama sekali** (tidak ada papan nama/poster/watermark — teks adalah sumber artefak AI paling gampang ketahuan), **tanpa orang dan hewan**, cuaca konsisten (langit mendung kelabu saat hujan deras), dan targetnya terlihat seperti rekaman HP asli, bukan sinematik AI. Gerak kamera mengikuti makna judul: judul aktivitas/gerak (marathon, mendaki, berjalan) memakai kamera POV maju seperti mata pelakunya, judul landscape memakai pan pelan, judul adegan diam memakai kamera diam handheld halus. Audio adalah suara hujan natural — tidak ada narasi, subtitle, atau musik. Hasil melewati QC frame+audio, dan Muse **berhenti di persetujuanmu**: tidak pernah memposting atau mengirim ke mana pun tanpa persetujuan eksplisit.
+
+**Contoh percakapan:**
+
+```
+Kamu:  /asmr 3 video acak
+Muse: (checklist intake singkat: jumlah, adegan, intensitas, waktu, kamera, durasi)
+Kamu:  gas
+Muse: (memproduksi 3 klip, QC frame+audio, lalu mengirim hasilnya untuk persetujuan)
+```
+
+### 3.10 Contoh hasil nyata — satu contoh terbaik per skill
 
 Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video beneran dari awal sampai jadi. Ini satu contoh terbaik untuk tiap skill — perhatikan teknik yang ditunjukkannya:
 
@@ -225,7 +257,9 @@ Skill-skill ini bukan teori: masing-masing sudah dipakai memproduksi video bener
 - **`/motion` — ["Cara Membuat Motion Grafis"](../examples/motion-cara-membuat-motion-grafis.mp4)** (99,47 detik, 1080x1920). Penjelasan motion graphics resolusi penuh yang melewati kelima gerbang persetujuan. Perhatikan: presenter maskot yang terkunci dan tidak berubah rupa, tipografi kinetik, dan subtitle stiker kata per kata.
 - **`/onthel` — [Tes gowes keliling kampung](../examples/onthel-keliling-kampung.mp4)** (10,0 detik, 720x1280). Gowes santai dari kampung menuju sawah berpetak. Perhatikan detail sepedanya: roda berjari-jari yang berputar dengan pedal dan kaki yang sinkron, plus kamera ikuti bergaya game.
 - **`/gantipresenter` — [Edit PhoneBot](../examples/gantipresenter-phonebot.mp4)** (58,4 detik). Video presenter yang sudah ada diedit ulang: presenter aslinya diganti maskot animasi 3D yang berperan sebagai streamer, audio diganti dubbing Bahasa Indonesia, subtitle dibakar ke video. Hasilnya diverifikasi frame demi frame — tidak ada satu pun sisa presenter asli yang bocor.
-- **`/color-pencil` — belum ada contoh produksi.** Ini skill terbaru di repo ini; produksi pertamanya masih ditunggu. Baris ini akan diisi begitu contoh pertamanya jadi — kami tidak mengarang contoh yang belum ada.
+- **`/color-pencil` — belum ada contoh di repo ini.** Produksi showcase pertamanya masih ditunggu. Baris ini akan diisi begitu contoh pertamanya jadi — kami tidak mengarang contoh yang belum ada.
+- **`/storybook` — belum ada contoh di repo ini.** Skill ini masih baru; produksi showcase pertamanya masih ditunggu.
+- **`/asmr` — belum ada contoh di repo ini.** Klip contohnya sudah ada dan dipakai produksi, tapi belum ditambahkan ke folder `examples/` repo ini.
 
 > **Catatan jujur:** satu video contoh untuk tiap skill **tersimpan di repo ini** di folder [`examples/`](../examples/) — klik judul produksinya untuk menonton. File hasil produksi lengkap dan file kerja tidak disimpan di sini; file media di tempat lain memang dikecualikan dari repo (lihat `.gitignore`). Skill adalah resepnya; produksi-produksi di atas adalah hasil yang keluar dari resep itu.
 
@@ -257,7 +291,7 @@ Skill menyebut folder dengan nama umum seperti `projects/…`, `assets/…`, dan
 
 ### 4.4 Musik dan efek suara
 
-Aturan keras di semua skill: **hanya musik/SFX berlisensi CC0 atau yang disintesis sendiri** — tidak pernah musik komersial tanpa lisensi dan tidak pernah suara comotan dari game/karya orang. Skill menyebut sumber CC0 sebagai contoh; kamu bebas menunjuk folder/library CC0 milikmu sendiri. Yang tidak boleh berubah: musik latar sesuai tema itu **wajib ada** di setiap video (dengarkan aturannya di checklist).
+Aturan keras di semua skill: **hanya musik/SFX berlisensi CC0 atau yang disintesis sendiri** — tidak pernah musik komersial tanpa lisensi dan tidak pernah suara comotan dari game/karya orang. Skill menyebut sumber CC0 sebagai contoh; kamu bebas menunjuk folder/library CC0 milikmu sendiri. Yang tidak boleh berubah: musik latar sesuai tema itu **wajib ada** di setiap video narasi (dengarkan aturannya di checklist) — dengan dua pengecualian yang tertulis di skill-nya masing-masing: `/storybook` melewatkan musik latar sampai kreator membukanya lagi, dan `/asmr` hanya memakai suara alam natural tanpa musik sama sekali.
 
 ### 4.5 Pemeran dan maskot itu milik kreator aslinya — buat punyamu sendiri
 

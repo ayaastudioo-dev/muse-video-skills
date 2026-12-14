@@ -1,6 +1,6 @@
 # Muse Video Skills
 
-A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with code-driven pipelines: Three.js 3D scenes, Canvas 2D line art, Remotion motion graphics, and presenter-replacement edits.
+A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with code-driven pipelines: Three.js 3D scenes, Canvas 2D line art, Remotion motion graphics, flat 2D storybook animation, photorealistic ASMR nature clips, and presenter-replacement edits. The suite currently contains **nine skills**.
 
 Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`) that tells Muse exactly how to run one video format: a coded intake checklist the creator answers with short codes, a scene table, locked characters and voices, camera grammar, layered quality checks, and a ready-to-post delivery package.
 
@@ -8,7 +8,7 @@ Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`)
 
 ## Snippets — 8-second previews
 
-Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
+Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (the six skills that already have showcase examples; `/color-pencil`, `/storybook` and `/asmr` do not have snippets yet) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
 
 https://github.com/user-attachments/assets/941c1ceb-19d6-469b-8908-ac5614f09a68
 
@@ -38,6 +38,8 @@ https://github.com/user-attachments/assets/70ec8414-d6bb-4667-a39b-19ef3327014d
 | `/hidup` | `skills/hidup_video/` | "Living World" overlay for any of the other skills: breathing/blinking characters, a world that moves on its own, living sound, prop-state continuity |
 | `/gantipresenter` | `skills/video_presenter_replacement/` | Edits an uploaded video: replaces the on-camera presenter with a 3D animated mascot streamer, Indonesian dub + burned-in subtitles |
 | `/color-pencil` | `skills/color_pencil_video/` | Colored-pencil-on-paper videos drawn with code: jittered strokes, hatched fills, line-boil animation |
+| `/storybook` | `skills/storybook_2d_flat_video/` | Flat 2D storybook videos: pastel palette, rounded simple shapes, locked cute characters, visual symbols, cross-sections and time-lapse growth, karaoke subtitles, five gates |
+| `/asmr` | `skills/asmr_video/` | Photorealistic ASMR rain/nature clips in phone-recording style: village and nature scenes, no text and no people, natural rain audio, camera movement that follows the title's meaning, batch production with frame+audio QC |
 
 ## Showcase — real productions made with these skills (contoh hasil nyata)
 
@@ -51,7 +53,9 @@ One best example per skill, all produced end-to-end with the exact playbooks in 
 | ["Cara Membuat Motion Grafis"](examples/motion-cara-membuat-motion-grafis.mp4) | `/motion` | 99.47s · 1080x1920 | A full-resolution motion-graphics explainer: locked mascot presenter, kinetic typography, word-by-word sticker subtitles, all five approval gates |
 | [Onthel village-ride test](examples/onthel-keliling-kampung.mp4) | `/onthel` | 10.0s · 720x1280 | A leisurely ride through a village to terraced rice fields: detailed spoked-wheel bicycle with synced pedals and legs, game-style follow camera |
 | [PhoneBot presenter replacement](examples/gantipresenter-phonebot.mp4) | `/gantipresenter` | 58.4s | An existing talking-head video re-edited: presenter replaced by the animated 3D mascot streamer, Indonesian dub + burned-in subtitles, verified frame-by-frame with zero presenter leakage |
-| — | `/color-pencil` | — | No example yet — the newest skill; its first production is still pending |
+| — | `/color-pencil` | — | No example in this repo yet; its first showcase production is still pending |
+| — | `/storybook` | — | No example in this repo yet; the skill is new and its first showcase production is still pending |
+| — | `/asmr` | — | No example in this repo yet; example clips exist in production use but have not been added here |
 
 > **Honest note:** one example video per skill **is included in this repo** under [`examples/`](examples/) — click a production title above to watch it. Full production outputs and working files are not kept here; media files are excluded elsewhere by design (see `.gitignore`). The skills are the recipes; these productions are what came out of them.
 

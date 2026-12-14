@@ -9,8 +9,8 @@ Flat 2D vector/storybook animation: pastel palette, simple rounded shapes, clean
 - Camera: slow zoom/pan with easing, parallax layers, never a stiff still; hard cut or dissolve between life stages; frontal perpendicular hold 1.5-2s on readable explanation material.
 - Animation principles placed appropriately: easing, spring, squash & stretch (small accents only), follow-through, stagger, floating, sprite, motion trail.
 - Subtitles burned in, readable, karaoke highlight; no speaker name labels.
-- SFX mandatory CC0 only; background music skipped until Bung reopens it. Voice: TTS or Bung's recording per project decision, stated honestly at Gate 4; never voice cloning unless Bung reopens.
+- SFX mandatory CC0 only; background music skipped until the creator reopens it. Voice: TTS or the creator's recording per project decision, stated honestly at Gate 4; never voice cloning unless the creator reopens it.
 - Assets: flat shapes are the style here, but every scene still needs layered depth (foreground/mid/background), soft shadows and consistent palette; semi-3D shading only as a deliberate accent, never accidental style drift.
 - Asset checklist per video by Gate 3 (ADA/BELUM), BELUM built and still-verified before render.
 - QC from final MP4 frames: character consistency, subtitle legibility, no overlap/tofu, audio no clipping/dead silence.
-- Finished video ships with posting package (title, caption, hashtags) and the send-destination choice: Kirim ke Paham60Detik / Kirim ke Roblox / Jangan kirim. Never send without Bung's approval; never mix webhooks.
+- Finished video ships with posting package (title, caption, hashtags) and an explicit send-destination choice (send to the creator's chosen destination, or do not send). Never send without the creator's approval; never mix up destination webhooks.

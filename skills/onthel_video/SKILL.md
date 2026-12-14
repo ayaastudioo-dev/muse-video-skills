@@ -1,6 +1,6 @@
 # Onthel-Life-Style 3D Video (/onthel)
 
-## GATE SYSTEM — semua skill pakai Gate (Bung's order, 2026-12-09: "semua skill harus ada Gate nya")
+## GATE SYSTEM — semua skill pakai Gate (the creator's order, 2026-12-09: "semua skill harus ada Gate nya")
 
 SUPERSEDES any earlier "no gates / lighter flow / no five SOP gates" statement in this skill. This pipeline now runs the five named gates below, adapted to its own workflow (not copied blindly from /motion). Rules for every gate:
 - Run the gates IN ORDER and never skip, auto-approve, or bypass one. Present the gate package, then WAIT for the user.
@@ -18,7 +18,7 @@ SUPERSEDES any earlier "no gates / lighter flow / no five SOP gates" statement i
 
 - Start this workflow when the user sends `/onthel` followed by a video title/topic, or says "bikin video onthel" plus a title.
 - This is an ADAPTATION of the `/roblox` Three.js pipeline (same render pattern, camera library, caption/music/QC rules), but with a completely different art direction: **Onthel Life: Street Bike-inspired**, NOT Roblox.
-- Flow mirrors `/roblox` (coded intake checklist, scene table for videos >30s, build, QC, deliver) and now runs its own five-gate system (see GATE SYSTEM below, added 2026-12-09 at Bung's order) — not a copy of /motion's SOP gates.
+- Flow mirrors `/roblox` (coded intake checklist, scene table for videos >30s, build, QC, deliver) and now runs its own five-gate system (see GATE SYSTEM below, added 2026-12-09 at the creator's order) — not a copy of /motion's SOP gates.
 - Legal/originality: inspired by the game's world and mood only. Never rip the game's assets, models, logo, music or UI. Every model (bike, character, village, rice fields, beach) is original code built in Three.js.
 
 ## Art direction — Onthel, not Roblox (locked by the creator 2026-12-07)
@@ -94,5 +94,5 @@ Companion skill `hidup_video` (`/hidup`) applies in full to every /onthel produc
 - **Prop/bike punya ingatan:** dust accumulates on the ridden bike, a modif part fitted in the garage stays fitted for the rest of the video, stamina/energy state persists — a resetting bike or prop fails QC.
 - **HIDUP Check in QC:** muted 1× watch — any 3 s stretch with no rider micro-motion AND no world motion fails (a pure ride shot passes on world life alone); plus surface-foley check and bike-state first-vs-last check. Report the result in delivery in one honest line.
 
-## SEND DESTINATION RULE (Bung, 2026-12-13)
-After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present **Kirim ke Paham60Detik**, **Kirim ke Roblox**, and **Jangan kirim** as the options. Each destination has its own n8n webhook; never mix them up. Send only to the destination Bung picks, and report the HTTP status and post ID back.
+## SEND DESTINATION RULE (the creator, 2026-12-13)
+After a finished video is delivered, the final send choice must name the DESTINATION, never a bare "Kirim": present each destination by name (e.g. **Kirim ke <Destination A>**, **Kirim ke <Destination B>**) plus **Jangan kirim** as the options. Each destination has its own webhook; never mix them up. Send only to the destination the creator picks, and report the HTTP status and post ID back.
