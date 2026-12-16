@@ -18,7 +18,7 @@ Analogi gampangnya: Muse adalah pekerjanya, skill adalah SOP-nya. Tanpa skill, M
 
 | Perintah | Format video |
 |---|---|
-| `/roblox` | Video 3D gaya Roblox (Three.js): narasi POV orang pertama + dialog bersuara, pemeran blocky yang terkunci, standar set padat ROBLOX PADAT (plastik blocky ber-studs, tiga lapis kedalaman — tekstur realistis adalah gagal QC) |
+| `/roblox` | Video 3D gaya Roblox (Three.js): narasi POV orang pertama + dialog bersuara, pemeran blocky yang terkunci, standar set padat ROBLOX PADAT (plastik blocky ber-studs, tiga lapis kedalaman — tekstur realistis adalah gagal QC), standar sinematografi SINEMATOGRAFI REVISI (kamera POV push-in, subjek utama pahlawan frame, reaksi badan wajib, cahaya berubah mengikuti emosi, tempo shot memendek) |
 | `/stickman` | Video stickman yang digambar murni dengan kode (Canvas 2D), dua mode: B1 garis minimal di kertas, B2 tokoh kartu berwarna di dunia berlayer |
 | `/motion` | Video motion graphics penjelasan (Remotion): tipografi kinetik, vektor SVG orisinal, presenter maskot terkunci, 5 gerbang persetujuan |
 | `/onthel` | Video 3D gaya sepeda onthel: kampung kecil Indonesia, pengendara low-poly berproporsi manusia, sepeda klasik detail |
@@ -94,6 +94,8 @@ Yang perlu kamu siapkan: judul/topik, pilihan pada checklist, dan persetujuan di
 **Alurnya:** checklist berkode (tema, format naskah POV + dialog, durasi, musik, pemeran) → tabel scene → render 3D (Three.js) → QC → video + paket posting. Pemeran dan suaranya terkunci antarvideo, jadi serimu konsisten. Musik latar sesuai tema wajib ada.
 
 **Standar setnya terkunci ROBLOX PADAT:** dunianya tetap Roblox beneran — blocky, plastik flat, studs di permukaan — tapi set-nya padat tiga lapis kedalaman (props di foreground, warung/tiang kabel/jemuran di tengah, deretan rumah berjendela menyala + kabut di belakang), lighting sinematik, dan latar yang hidup. Tekstur realistis (serat kayu, bata, tanah kotor) justru gagal QC di skill ini, karena begitu teksturnya kaya, hasilnya berhenti terlihat seperti Roblox. Kayanya di kepadatan dan atmosfer, bukan di tekstur.
+
+**Standar sinematografinya terkunci SINEMATOGRAFI REVISI:** kamera adalah mata penonton — POV over-shoulder/FPV dengan push-in pelan mendekati sumber tegang/kagum, bukan wide statis berulang dari sudut yang sama. Subjek yang dijanjikan judul (hantu, kunang-kunang, objek rahasia) wajib tampil besar dan terbaca jelas minimal satu beat ikonik. Setiap beat emosi wajib dibaca dari reaksi badan (mundur, menempel dinding, menutup mulut, tersentak), bukan cuma ekspresi wajah. Cahaya berubah mengikuti emosi — lampu mati bertahap di horor, cahaya subjek menerangi wajah di edukasi — dan tempo shot memendek menjelang puncak. Diagnosisnya: kamera terlalu jauh membunuh rasa takut di horor dan rasa kagum di edukasi.
 
 **Contoh percakapan:**
 
