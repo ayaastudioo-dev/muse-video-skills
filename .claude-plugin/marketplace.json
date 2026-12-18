@@ -1,0 +1,21 @@
+{
+  "name": "muse-video-skills",
+  "owner": {
+    "name": "bungrahman",
+    "url": "https://github.com/bungrahman"
+  },
+  "metadata": {
+    "description": "Production skills for Muse to make vertical short-form videos end-to-end."
+  },
+  "plugins": [
+    {
+      "name": "muse-video-skills",
+      "source": "./",
+      "description": "Production skills for Muse to make vertical short-form videos end-to-end.",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    }
+  ]
+}
